@@ -78,7 +78,7 @@ export const POST: APIRoute = async ({ request }) => {
 	}
 
 	const text = (typeof body.text === 'string' ? body.text : '').trim()
-	const sprite = typeof body.sprite === 'string' && SPRITE_RE.test(body.sprite) ? body.sprite : 'note_plain_cream.png'
+	const sprite = typeof body.sprite === 'string' && SPRITE_RE.test(body.sprite) ? body.sprite : 'set1_5.png'
 	const pin = typeof body.pin === 'string' && PINS.includes(body.pin) ? body.pin : 'pin_red'
 	const x = typeof body.x === 'number' && Number.isFinite(body.x) ? clamp(body.x, 0, 100) : 50
 	const y = typeof body.y === 'number' && Number.isFinite(body.y) ? clamp(body.y, 0, 2000) : 50
