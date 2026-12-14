@@ -2,6 +2,7 @@ export const prerender = false
 
 import type { APIRoute } from 'astro'
 import { Resend } from 'resend'
+import { clientIp, overLimit } from '../../lib/rate-limit'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -34,6 +35,13 @@ export const POST: APIRoute = async ({ request }) => {
 	if (!EMAIL_RE.test(email)) {
 		return new Response(JSON.stringify({ ok: false, error: 'Please enter a valid email address.' }), {
 			status: 400,
+			headers,
+		})
+	}
+
+	if (await overLimit('subscribe', clientIp(request), 50, 86400)) {
+		return new Response(JSON.stringify({ ok: false, error: 'Too many sign-ups from here today. Please try again tomorrow.' }), {
+			status: 429,
 			headers,
 		})
 	}

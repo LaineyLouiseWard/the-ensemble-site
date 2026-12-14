@@ -675,7 +675,7 @@ const PINNED_POSTERS = [
 
 		// --- Load from API ---
 		function loadNotes() {
-			fetch('/api/pinboard')
+			fetch('/api/pinboard', { headers: { 'X-Cork-Session': sessionId } })
 				.then(function (r) {
 					return r.json()
 				})

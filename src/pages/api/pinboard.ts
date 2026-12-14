@@ -1,9 +1,17 @@
 export const prerender = false
 
 import type { APIRoute } from 'astro'
+import { clientIp, overLimit } from '../../lib/rate-limit'
 
 const MAX_TEXT = 80
 const MAX_NOTES = 50
+const MAX_SESSION = 64
+const PINS = ['pin_red', 'pin_yellow', 'pin_black']
+const SPRITE_RE = /^[A-Za-z0-9_-]{1,40}\.png$/
+
+function clamp(n: number, min: number, max: number): number {
+	return Math.min(max, Math.max(min, n))
+}
 
 function getRedis() {
 	const url = (import.meta.env.UPSTASH_REDIS_REST_URL ?? process.env.UPSTASH_REDIS_REST_URL
@@ -30,17 +38,22 @@ async function redisCmd(url: string, token: string, cmd: string[]): Promise<unkn
 const KEY = 'pinboard:notes'
 const headers = { 'Content-Type': 'application/json' }
 
-// GET — return all notes
-export const GET: APIRoute = async () => {
+// GET — return all notes; a note's session id goes only to the session that wrote it
+export const GET: APIRoute = async ({ request }) => {
 	const { url, token } = getRedis()
 	if (!url || !token) {
 		return new Response(JSON.stringify({ notes: [] }), { headers })
 	}
 	try {
 		const raw = await redisCmd(url, token, ['LRANGE', KEY, '0', '-1']) as string[]
+		const caller = request.headers.get('x-cork-session') || ''
 		const notes = (raw || []).map((s: string) => {
 			try { return JSON.parse(s) } catch { return null }
-		}).filter(Boolean)
+		}).filter(Boolean).map((n: Record<string, unknown>) => {
+			if (caller && n.sessionId === caller) return n
+			const { sessionId: _hidden, ...rest } = n
+			return rest
+		})
 		return new Response(JSON.stringify({ notes }), {
 			headers: { ...headers, 'Cache-Control': 'no-store' },
 		})
@@ -65,18 +78,21 @@ export const POST: APIRoute = async ({ request }) => {
 	}
 
 	const text = (typeof body.text === 'string' ? body.text : '').trim()
-	const sprite = typeof body.sprite === 'string' ? body.sprite : 'note_plain_cream.png'
-	const pin = typeof body.pin === 'string' ? body.pin : 'pin_red'
-	const x = typeof body.x === 'number' ? body.x : 50
-	const y = typeof body.y === 'number' ? body.y : 50
-	const tilt = typeof body.tilt === 'number' ? body.tilt : 0
+	const sprite = typeof body.sprite === 'string' && SPRITE_RE.test(body.sprite) ? body.sprite : 'note_plain_cream.png'
+	const pin = typeof body.pin === 'string' && PINS.includes(body.pin) ? body.pin : 'pin_red'
+	const x = typeof body.x === 'number' && Number.isFinite(body.x) ? clamp(body.x, 0, 100) : 50
+	const y = typeof body.y === 'number' && Number.isFinite(body.y) ? clamp(body.y, 0, 2000) : 50
+	const tilt = typeof body.tilt === 'number' && Number.isFinite(body.tilt) ? clamp(body.tilt, -45, 45) : 0
 	const sessionId = typeof body.sessionId === 'string' ? body.sessionId : ''
 
 	if (!text || text.length > MAX_TEXT) {
 		return new Response(JSON.stringify({ ok: false, error: `Text required (max ${MAX_TEXT} chars)` }), { status: 400, headers })
 	}
-	if (!sessionId) {
+	if (!sessionId || sessionId.length > MAX_SESSION) {
 		return new Response(JSON.stringify({ ok: false, error: 'Missing session' }), { status: 400, headers })
+	}
+	if (await overLimit('pinboard', clientIp(request), 60, 3600)) {
+		return new Response(JSON.stringify({ ok: false, error: 'Too many notes for now. Try again later.' }), { status: 429, headers })
 	}
 
 	const note = {
@@ -165,8 +181,8 @@ export const PATCH: APIRoute = async ({ request }) => {
 
 	const noteId = typeof body.id === 'string' ? body.id : ''
 	const sessionId = typeof body.sessionId === 'string' ? body.sessionId : ''
-	const newX = typeof body.x === 'number' ? body.x : null
-	const newY = typeof body.y === 'number' ? body.y : null
+	const newX = typeof body.x === 'number' && Number.isFinite(body.x) ? clamp(body.x, 0, 100) : null
+	const newY = typeof body.y === 'number' && Number.isFinite(body.y) ? clamp(body.y, 0, 2000) : null
 
 	if (!noteId || !sessionId || newX === null || newY === null) {
 		return new Response(JSON.stringify({ ok: false, error: 'Missing fields' }), { status: 400, headers })

@@ -4,11 +4,16 @@ import type { APIRoute } from 'astro'
 import { Resend } from 'resend'
 import { TRACKS } from '../../consts'
 import { getCollection } from 'astro:content'
+import { clientIp, overLimit } from '../../lib/rate-limit'
 
 const VALID_TRACKS: readonly string[] = TRACKS.map(function (t) { return t.slug })
 const MAX_FILES = 3
 const MAX_FILE_SIZE = 5 * 1024 * 1024 // 5 MB
 const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/gif', 'image/webp']
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const MAX_TITLE = 200
+const MAX_NAME = 100
+const MAX_EMAIL = 254
 
 export const POST: APIRoute = async ({ request }) => {
 	const headers = { 'Content-Type': 'application/json' }
@@ -67,6 +72,28 @@ export const POST: APIRoute = async ({ request }) => {
 	if (!VALID_TRACKS.includes(track)) {
 		return new Response(JSON.stringify({ ok: false, error: 'Invalid topic.' }), {
 			status: 400,
+			headers,
+		})
+	}
+
+	if (email && (email.length > MAX_EMAIL || !EMAIL_RE.test(email))) {
+		return new Response(JSON.stringify({ ok: false, error: 'Please enter a valid email address.' }), {
+			status: 400,
+			headers,
+		})
+	}
+
+	if (title.length > MAX_TITLE || name.length > MAX_NAME) {
+		return new Response(JSON.stringify({ ok: false, error: 'The title or name is too long.' }), {
+			status: 400,
+			headers,
+		})
+	}
+
+	// Each submission sends up to two emails from a quota of 100 a day
+	if ((await overLimit('submit', clientIp(request), 5, 86400)) || (await overLimit('submit', 'all', 40, 86400))) {
+		return new Response(JSON.stringify({ ok: false, error: 'Too many submissions today. Please try again tomorrow.' }), {
+			status: 429,
 			headers,
 		})
 	}
