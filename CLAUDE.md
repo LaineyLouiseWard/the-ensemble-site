@@ -135,4 +135,4 @@ Footer fetches Open-Meteo API (UCD coords 53.308, -6.223) client-side. Single fe
 - Homepage parallax hero banner with pixel-art layers
 - Prioritize readability
 - Dark/light/auto theme support
-- Consistent `pt-36` title positioning across pages
+- Consistent `pt-24` title positioning across pages
