@@ -12,7 +12,7 @@ allPosts.forEach((post) => {
 	})
 })
 // First row is fixed; everyone else follows alphabetically
-const FIRST = ['julius', 'anonymous', 'lainey']
+const FIRST = ['julius', 'anonymous', 'muhammad']
 const rank = (id: string) => (FIRST.includes(id) ? FIRST.indexOf(id) : FIRST.length)
 const authors = allAuthors.sort((a, b) => rank(a.id) - rank(b.id) || a.data.name.localeCompare(b.data.name))
 const remainder = authors.length % 3
