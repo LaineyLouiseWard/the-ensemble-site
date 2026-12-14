@@ -303,6 +303,10 @@ const EVENT_TYPES = ['seminar', 'meeting', 'social', 'conference', 'training', '
 			color: #fff;
 			border-color: var(--btn-color, var(--color-foreground-dark));
 		}
+		/* "Upcoming" has no type colour, so its dark-mode background is near-white */
+		:global(.dark) .filter-btn[data-filter='all']:global(.active) {
+			color: var(--color-background-dark);
+		}
 	</style>
 
 	<script is:inline define:vars={{ allEvents }}>
