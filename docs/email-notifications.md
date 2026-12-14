@@ -27,7 +27,7 @@ table layout so it renders in Gmail/Outlook.
 Before any domain setup, send yourself the real email to check how it looks:
 
 ```
-node scripts/send-newsletter.mjs creation-of-a-break --test lainey.ward1@ucdconnect.ie
+node scripts/send-newsletter.mjs creation-of-a-break --test you@example.com
 ```
 
 This sends a single email from `onboarding@resend.dev` (Resend's sandbox sender). Two
@@ -123,7 +123,7 @@ that post's authors the comment and a link back to it. Only authors listed in th
 The secret can't be read back, so to add someone, set the whole list again:
 
 ```
-gh secret set AUTHOR_EMAILS --body '{"lainey": "lainey.ward1@ucdconnect.ie", "anton": "his@email"}'
+gh secret set AUTHOR_EMAILS --body '{"lainey": "her@email", "anton": "his@email"}'
 ```
 
 The keys are author ids (`src/content/authors/<id>.json`). The Action also needs the

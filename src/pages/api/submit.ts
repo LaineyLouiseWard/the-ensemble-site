@@ -188,7 +188,7 @@ ${websiteUrl ? `<p><strong>Website:</strong> ${escapeHtml(websiteUrl)}</p>` : ''
 		const replyTo =
 			import.meta.env.NEWSLETTER_REPLY_TO ||
 			process.env.NEWSLETTER_REPLY_TO ||
-			'lainey.ward1@ucdconnect.ie'
+			toEmail
 		const review = buildReviewerEmail(reviewerChoice, name, title)
 		try {
 			await resend.emails.send({

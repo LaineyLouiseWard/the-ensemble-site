@@ -52,7 +52,7 @@ if (!slug || slugs.length > 2) {
 const apiKey = env.RESEND_FULL_API_KEY || env.RESEND_API_KEY
 const siteUrl = (env.SITE_URL || '').replace(/\/$/, '')
 const from = testEmail ? env.NEWSLETTER_FROM || 'The Ensemble Edit <onboarding@resend.dev>' : env.NEWSLETTER_FROM
-const replyTo = env.NEWSLETTER_REPLY_TO || 'lainey.ward1@ucdconnect.ie'
+const replyTo = env.NEWSLETTER_REPLY_TO || env.SUBMIT_TO_EMAIL
 const audienceId = env.RESEND_AUDIENCE_ID
 const segmentId = env.RESEND_SEGMENT_ID
 const required = previewPath
@@ -73,7 +73,6 @@ const TRACK_LABELS = {
 	discussion: 'Discussion',
 	events: 'Events',
 	research: 'Research',
-	'quick-take': 'Quick Take',
 }
 
 // --- read a post's frontmatter + author + cover into template fields ---
