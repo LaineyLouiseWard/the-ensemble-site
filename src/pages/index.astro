@@ -13,7 +13,9 @@ const allPosts = (await getCollection('blog')).sort(
 )
 
 const featured = allPosts.filter((p) => p.data.featured)
-const latest = allPosts.filter((p) => !p.data.featured)
+const LATEST_LIMIT = 6
+const allLatest = allPosts.filter((p) => !p.data.featured)
+const latest = allLatest.slice(0, LATEST_LIMIT)
 
 const authors = await getCollection('authors')
 const heroAvatars = authors.map((a) => ({
@@ -58,13 +60,10 @@ const heroAvatars = authors.map((a) => ({
 		</section>
 	</div>
 
-	<!-- Corkboard -->
-	<Corkboard />
-
 	<!-- Latest -->
 	{
 		latest.length > 0 && (
-			<section class="app-container pt-16 pb-24">
+			<section class="app-container pt-16">
 				<h2 class="font-meta text-xs uppercase tracking-[0.2em] text-foreground/70 dark:text-foreground-dark/70 font-medium mb-4">
 					Latest
 				</h2>
@@ -73,9 +72,24 @@ const heroAvatars = authors.map((a) => ({
 						<BlogCard post={post} />
 					))}
 				</div>
+				{allLatest.length > LATEST_LIMIT && (
+					<div class="mt-12 text-center">
+						<a
+							href="/blog/"
+							class="font-meta uppercase font-medium text-xs tracking-[0.18em] text-foreground/70 dark:text-foreground-dark/70 hover:text-primary dark:hover:text-primary-dark transition-colors"
+						>
+							All posts →
+						</a>
+					</div>
+				)}
 			</section>
 		)
 	}
+
+	<!-- Corkboard -->
+	<div class="pb-24">
+		<Corkboard />
+	</div>
 
 	<!-- Subscribe -->
 	<SubscribeForm />
