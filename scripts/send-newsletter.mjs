@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /*
- * Create a DRAFT "new article" broadcast in Resend from one or two blog posts.
+ * Create a DRAFT "new article" broadcast in Resend from one, two or three blog posts.
  *
  *   node scripts/send-newsletter.mjs <slug>                    single-post email
  *   node scripts/send-newsletter.mjs <slug1> <slug2>           dual-post email (slug1 featured)
+ *   node scripts/send-newsletter.mjs <slug1> <slug2> <slug3>   triple-post email (slug1 featured)
  *   node scripts/send-newsletter.mjs <slug> --test you@email   send yourself a test instead
  *   node scripts/send-newsletter.mjs <slug> --preview out.html write filled HTML locally, no Resend
  *
  * It reads the post frontmatter, fills templates/newsletter-email.html (or
- * newsletter-email-dual.html when two slugs are given), and creates the broadcast
+ * newsletter-email-dual.html / -triple.html for two / three slugs), and creates the broadcast
  * as a DRAFT (never sends). You then open Resend, review, and click Send — so
  * edits/re-runs can never email anyone twice.
  *
@@ -32,7 +33,7 @@ if (existsSync(resolve(ROOT, '.env'))) {
 
 const argv = process.argv.slice(2)
 const slugs = argv.filter((a, i) => !a.startsWith('--') && argv[i - 1] !== '--test' && argv[i - 1] !== '--preview')
-const [slug, slug2] = slugs
+const [slug, slug2, slug3] = slugs
 // --test <email> (or --test=<email>): send a single test email to that address using
 // onboarding@resend.dev — no audience or verified domain needed. Without it, a draft
 // broadcast is created instead.
@@ -43,8 +44,8 @@ const flagValue = (name) => {
 }
 const testEmail = flagValue('test')
 const previewPath = flagValue('preview')
-if (!slug || slugs.length > 2) {
-	console.error('Usage: node scripts/send-newsletter.mjs <slug> [slug2] [--test you@email] [--preview out.html]')
+if (!slug || slugs.length > 3) {
+	console.error('Usage: node scripts/send-newsletter.mjs <slug> [slug2] [slug3] [--test you@email] [--preview out.html]')
 	process.exit(1)
 }
 
@@ -143,9 +144,14 @@ function readPost(slug) {
 
 const p1 = readPost(slug)
 const p2 = slug2 ? readPost(slug2) : null
+const p3 = slug3 ? readPost(slug3) : null
 
 // --- fill template ---
-const templateFile = p2 ? 'templates/newsletter-email-dual.html' : 'templates/newsletter-email.html'
+const templateFile = p3
+	? 'templates/newsletter-email-triple.html'
+	: p2
+		? 'templates/newsletter-email-dual.html'
+		: 'templates/newsletter-email.html'
 let html = readFileSync(resolve(ROOT, templateFile), 'utf8')
 const fill = {
 	'{{TITLE}}': p1.title,
@@ -167,12 +173,22 @@ const fill = {
 		'{{COVER_URL2}}': p2.coverUrl,
 		'{{ARTICLE_URL2}}': p2.articleUrl,
 	}),
+	...(p3 && {
+		'{{TITLE3}}': p3.title,
+		'{{DESCRIPTION3}}': p3.description,
+		'{{TRACK3}}': p3.track,
+		'{{AUTHOR3}}': p3.author,
+		'{{AUTHOR_AVATAR3}}': p3.avatarUrl,
+		'{{DATE3}}': p3.date,
+		'{{COVER_URL3}}': p3.coverUrl,
+		'{{ARTICLE_URL3}}': p3.articleUrl,
+	}),
 }
 for (const [k, v] of Object.entries(fill)) html = html.split(k).join(v)
 // strip the leading HTML comment block (the usage notes) so it isn't sent
 html = html.replace(/^<!--[\s\S]*?-->\s*/, '')
 
-const subject = `New on The Ensemble Edit: ${p1.title}` + (p2 ? ' (+1 more)' : '')
+const subject = `New on The Ensemble Edit: ${p1.title}` + (slugs.length > 1 ? ` (+${slugs.length - 1} more)` : '')
 
 if (previewPath) {
 	writeFileSync(previewPath, html.split('{{{RESEND_UNSUBSCRIBE_URL}}}').join(siteUrl))
@@ -213,4 +229,5 @@ if (testEmail) {
 	console.log(`  Subject: ${subject}`)
 	console.log(`  Cover URL: ${p1.coverUrl}  (must be live — deploy first)`)
 	if (p2) console.log(`  Cover 2:   ${p2.coverUrl}`)
+	if (p3) console.log(`  Cover 3:   ${p3.coverUrl}`)
 }

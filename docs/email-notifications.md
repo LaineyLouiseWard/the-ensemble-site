@@ -74,6 +74,9 @@ node scripts/send-newsletter.mjs creation-of-a-break
 # feature TWO posts in one email (first = hero with blurb+button, second = "Also new"):
 node scripts/send-newsletter.mjs <slug1> <slug2>
 
+# THREE posts (first = hero, second and third = "Also new", in that order):
+node scripts/send-newsletter.mjs <slug1> <slug2> <slug3>
+
 # check the layout locally without touching Resend (open the file in a browser;
 # run with SITE_URL=http://localhost:4399 while `yarn dev` is running to see images):
 node scripts/send-newsletter.mjs <slug> --preview /tmp/email.html
