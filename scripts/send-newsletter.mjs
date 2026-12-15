@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 /*
- * Create a DRAFT "new article" broadcast in Resend from one, two or three blog posts.
+ * Create a DRAFT "new article" broadcast in Resend from one to four blog posts.
  *
  *   node scripts/send-newsletter.mjs <slug>                    single-post email
  *   node scripts/send-newsletter.mjs <slug1> <slug2>           dual-post email (slug1 featured)
  *   node scripts/send-newsletter.mjs <slug1> <slug2> <slug3>   triple-post email (slug1 featured)
+ *   node scripts/send-newsletter.mjs <slug1> ... <slug4>       four-post email (slug1 featured)
  *   node scripts/send-newsletter.mjs <slug> --test you@email   send yourself a test instead
  *   node scripts/send-newsletter.mjs <slug> --preview out.html write filled HTML locally, no Resend
  *
  * It reads the post frontmatter, fills templates/newsletter-email.html (or
- * newsletter-email-dual.html / -triple.html for two / three slugs), and creates the broadcast
+ * newsletter-email-dual.html / -triple.html / -quad.html for two / three / four slugs), and creates the broadcast
  * as a DRAFT (never sends). You then open Resend, review, and click Send — so
  * edits/re-runs can never email anyone twice.
  *
@@ -33,7 +34,7 @@ if (existsSync(resolve(ROOT, '.env'))) {
 
 const argv = process.argv.slice(2)
 const slugs = argv.filter((a, i) => !a.startsWith('--') && argv[i - 1] !== '--test' && argv[i - 1] !== '--preview')
-const [slug, slug2, slug3] = slugs
+const [slug, slug2, slug3, slug4] = slugs
 // --test <email> (or --test=<email>): send a single test email to that address using
 // onboarding@resend.dev — no audience or verified domain needed. Without it, a draft
 // broadcast is created instead.
@@ -44,8 +45,8 @@ const flagValue = (name) => {
 }
 const testEmail = flagValue('test')
 const previewPath = flagValue('preview')
-if (!slug || slugs.length > 3) {
-	console.error('Usage: node scripts/send-newsletter.mjs <slug> [slug2] [slug3] [--test you@email] [--preview out.html]')
+if (!slug || slugs.length > 4) {
+	console.error('Usage: node scripts/send-newsletter.mjs <slug> [slug2] [slug3] [slug4] [--test you@email] [--preview out.html]')
 	process.exit(1)
 }
 
@@ -138,6 +139,8 @@ function readPost(slug) {
 		avatarUrl: `${siteUrl}${avatar}`,
 		date,
 		coverUrl: `${siteUrl}/email/${slug}.png`,
+		// 3:2 crop for the side-by-side cards in the three-post email; falls back to the cover
+		cardUrl: `${siteUrl}/email/${slug}${existsSync(resolve(ROOT, `public/email/${slug}-card.jpg`)) ? '-card.jpg' : '.png'}`,
 		articleUrl: `${siteUrl}/blog/${slug}/`,
 	}
 }
@@ -145,13 +148,16 @@ function readPost(slug) {
 const p1 = readPost(slug)
 const p2 = slug2 ? readPost(slug2) : null
 const p3 = slug3 ? readPost(slug3) : null
+const p4 = slug4 ? readPost(slug4) : null
 
 // --- fill template ---
-const templateFile = p3
-	? 'templates/newsletter-email-triple.html'
-	: p2
-		? 'templates/newsletter-email-dual.html'
-		: 'templates/newsletter-email.html'
+const templateFile = p4
+	? 'templates/newsletter-email-quad.html'
+	: p3
+		? 'templates/newsletter-email-triple.html'
+		: p2
+			? 'templates/newsletter-email-dual.html'
+			: 'templates/newsletter-email.html'
 let html = readFileSync(resolve(ROOT, templateFile), 'utf8')
 const fill = {
 	'{{TITLE}}': p1.title,
@@ -171,6 +177,7 @@ const fill = {
 		'{{AUTHOR_AVATAR2}}': p2.avatarUrl,
 		'{{DATE2}}': p2.date,
 		'{{COVER_URL2}}': p2.coverUrl,
+		'{{CARD_URL2}}': p2.cardUrl,
 		'{{ARTICLE_URL2}}': p2.articleUrl,
 	}),
 	...(p3 && {
@@ -181,7 +188,17 @@ const fill = {
 		'{{AUTHOR_AVATAR3}}': p3.avatarUrl,
 		'{{DATE3}}': p3.date,
 		'{{COVER_URL3}}': p3.coverUrl,
+		'{{CARD_URL3}}': p3.cardUrl,
 		'{{ARTICLE_URL3}}': p3.articleUrl,
+	}),
+	...(p4 && {
+		'{{TITLE4}}': p4.title,
+		'{{DESCRIPTION4}}': p4.description,
+		'{{TRACK4}}': p4.track,
+		'{{AUTHOR4}}': p4.author,
+		'{{AUTHOR_AVATAR4}}': p4.avatarUrl,
+		'{{CARD_URL4}}': p4.cardUrl,
+		'{{ARTICLE_URL4}}': p4.articleUrl,
 	}),
 }
 for (const [k, v] of Object.entries(fill)) html = html.split(k).join(v)

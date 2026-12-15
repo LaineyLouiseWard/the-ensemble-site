@@ -3,9 +3,11 @@
 
   Used automatically when you pass three slugs:
     node scripts/send-newsletter.mjs <slug1> <slug2> <slug3>
-  The first slug is the featured post (cover, blurb, button); the second and
-  third appear beneath it, in that order, as "Also new" with their own cover,
-  title, and byline.
+  Each post sits in its own white box. The first slug is the featured post
+  (masthead, cover, blurb, link); the second and third are two smaller boxes
+  beneath it, side by side on wide screens and stacked on phones. Each small
+  box shows public/email/<slug>-card.jpg (a 3:2 crop, 600 px wide) when that
+  file exists, else the full cover.
 
   Same rules as the single template: {{DOUBLE_BRACE}} tokens are filled by the
   script, {{{TRIPLE_BRACE}}} tokens are filled by Resend at send time.
@@ -16,6 +18,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>The Ensemble Edit</title>
+<style>
+  /* Small boxes stack by default; on wide screens they sit side by side. */
+  @media only screen and (min-width:600px) {
+    .ee-card { display:table-cell !important; width:50% !important; }
+    .ee-gap { display:table-cell !important; width:16px !important; }
+  }
+</style>
+<!--[if mso]><style>.ee-card { width:292px; } .ee-gap { width:16px; }</style><![endif]-->
 </head>
 <body style="margin:0;padding:0;background-color:#ece8df;">
   <div style="display:none;max-height:0;overflow:hidden;opacity:0;">{{DESCRIPTION}}</div>
@@ -24,133 +34,107 @@
     <tr>
       <td align="center" style="padding:32px 16px;">
 
-        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:100%;background-color:#ffffff;border:1px solid #e3ddd0;border-radius:14px;overflow:hidden;font-family:Georgia,'Times New Roman',serif;">
+        <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;font-family:Georgia,'Times New Roman',serif;">
 
-          <!-- masthead banner -->
+          <!-- featured post: its own box, with the masthead on top -->
           <tr>
-            <td style="padding:0;">
-              <img src="{{SITE_URL}}/email/banner.jpg" alt="The Ensemble Edit — where disciplines converge and ideas diverge" width="600" style="display:block;width:100%;height:auto;border:0;" />
-            </td>
-          </tr>
-
-          <!-- featured post cover -->
-          <tr>
-            <td style="padding:0;">
-              <img src="{{COVER_URL}}" alt="{{TITLE}}" width="600" style="display:block;width:100%;height:auto;border:0;" />
-            </td>
-          </tr>
-
-          <!-- featured post body -->
-          <tr>
-            <td style="padding:32px 36px 8px;">
-              <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;">New post · {{TRACK}}</div>
-              <h1 style="font-family:Georgia,serif;font-size:31px;line-height:1.2;color:#0c0c0c;margin:10px 0 6px;font-weight:700;">{{TITLE}}</h1>
-              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 18px;">
-                <tr>
-                  <td style="padding-right:9px;"><img src="{{AUTHOR_AVATAR}}" alt="" height="28" style="display:block;height:28px;width:auto;border:0;" /></td>
-                  <td style="font-family:Georgia,serif;font-size:14px;color:#8a8378;">By {{AUTHOR}} · {{DATE}}</td>
-                </tr>
-              </table>
-              <p style="font-family:Georgia,serif;font-size:18px;line-height:1.55;color:#3a3a3a;margin:0 0 26px;">{{DESCRIPTION}}</p>
-
-              <table role="presentation" cellpadding="0" cellspacing="0">
-                <tr>
-                  <td style="background-color:#0784b5;border-radius:8px;">
-                    <a href="{{ARTICLE_URL}}" style="display:inline-block;padding:14px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#ffffff;text-decoration:none;font-weight:600;">Read the article&nbsp;→</a>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-
-          <tr><td style="padding:30px 36px 0;"><div style="border-top:1px solid #ece8df;"></div></td></tr>
-
-          <!-- second post -->
-          <tr>
-            <td style="padding:26px 36px 0;">
-              <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;">Also new · {{TRACK2}}</div>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:14px 36px 0;">
-              <a href="{{ARTICLE_URL2}}" style="text-decoration:none;">
-                <img src="{{COVER_URL2}}" alt="{{TITLE2}}" width="528" style="display:block;width:100%;height:auto;border:0;border-radius:8px;" />
+            <td style="background-color:#ffffff;border:1px solid #e3ddd0;border-radius:14px;">
+              <img src="{{SITE_URL}}/email/banner.jpg" alt="The Ensemble Edit — where disciplines converge and ideas diverge" width="598" style="display:block;width:100%;height:auto;border:0;border-radius:13px 13px 0 0;" />
+              <a href="{{ARTICLE_URL}}" style="text-decoration:none;">
+                <img src="{{COVER_URL}}" alt="{{TITLE}}" width="598" style="display:block;width:100%;height:auto;border:0;" />
               </a>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:16px 36px 6px;">
-              <h2 style="font-family:Georgia,serif;font-size:24px;line-height:1.25;margin:0 0 8px;font-weight:700;">
-                <a href="{{ARTICLE_URL2}}" style="color:#0c0c0c;text-decoration:none;">{{TITLE2}}</a>
-              </h2>
-              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 10px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
                 <tr>
-                  <td style="padding-right:8px;"><img src="{{AUTHOR_AVATAR2}}" alt="" height="24" style="display:block;height:24px;width:auto;border:0;" /></td>
-                  <td style="font-family:Georgia,serif;font-size:13px;color:#8a8378;">By {{AUTHOR2}} · {{DATE2}}</td>
-                </tr>
-              </table>
-              <p style="font-family:Georgia,serif;font-size:16px;line-height:1.55;color:#3a3a3a;margin:0 0 16px;">{{DESCRIPTION2}}</p>
-              <table role="presentation" cellpadding="0" cellspacing="0">
-                <tr>
-                  <td style="background-color:#0784b5;border-radius:8px;">
-                    <a href="{{ARTICLE_URL2}}" style="display:inline-block;padding:14px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#ffffff;text-decoration:none;font-weight:600;">Read the article&nbsp;→</a>
+                  <td style="padding:28px 36px 30px;">
+                    <div style="font-family:Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;font-size:12px;">{{TRACK}}</div>
+                    <h1 style="font-family:Georgia,serif;font-size:31px;line-height:1.2;margin:10px 0 6px;font-weight:700;">
+                      <a href="{{ARTICLE_URL}}" style="color:#0c0c0c;text-decoration:none;">{{TITLE}}</a>
+                    </h1>
+                    <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;">
+                      <tr>
+                        <td style="padding-right:9px;"><img src="{{AUTHOR_AVATAR}}" alt="" height="28" style="display:block;height:28px;width:auto;border:0;" /></td>
+                        <td style="font-family:Georgia,serif;font-size:14px;color:#8a8378;">By {{AUTHOR}} · {{DATE}}</td>
+                      </tr>
+                    </table>
+                    <p style="font-family:Georgia,serif;font-size:18px;line-height:1.55;color:#3a3a3a;margin:0 0 14px;">{{DESCRIPTION}}</p>
+                    <a href="{{ARTICLE_URL}}" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#0784b5;text-decoration:none;font-weight:700;">Read the article&nbsp;→</a>
                   </td>
                 </tr>
               </table>
             </td>
           </tr>
 
-          <tr><td style="padding:30px 36px 0;"><div style="border-top:1px solid #ece8df;"></div></td></tr>
+          <tr><td style="height:16px;line-height:16px;font-size:0;">&nbsp;</td></tr>
 
-          <!-- third post -->
+          <!-- second and third posts: one box each -->
           <tr>
-            <td style="padding:26px 36px 0;">
-              <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;">Also new · {{TRACK3}}</div>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:14px 36px 0;">
-              <a href="{{ARTICLE_URL3}}" style="text-decoration:none;">
-                <img src="{{COVER_URL3}}" alt="{{TITLE3}}" width="528" style="display:block;width:100%;height:auto;border:0;border-radius:8px;" />
-              </a>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:16px 36px 6px;">
-              <h2 style="font-family:Georgia,serif;font-size:24px;line-height:1.25;margin:0 0 8px;font-weight:700;">
-                <a href="{{ARTICLE_URL3}}" style="color:#0c0c0c;text-decoration:none;">{{TITLE3}}</a>
-              </h2>
-              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 10px;">
+            <td>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
                 <tr>
-                  <td style="padding-right:8px;"><img src="{{AUTHOR_AVATAR3}}" alt="" height="24" style="display:block;height:24px;width:auto;border:0;" /></td>
-                  <td style="font-family:Georgia,serif;font-size:13px;color:#8a8378;">By {{AUTHOR3}} · {{DATE3}}</td>
+              <td class="ee-card" valign="top" style="display:block;vertical-align:top;background-color:#ffffff;border:1px solid #e3ddd0;border-radius:14px;">
+                <a href="{{ARTICLE_URL2}}" style="text-decoration:none;">
+                  <img src="{{CARD_URL2}}" alt="{{TITLE2}}" width="290" style="display:block;width:100%;height:auto;border:0;border-radius:13px 13px 0 0;" />
+                </a>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="padding:16px 20px 22px;">
+                      <div style="font-family:Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;font-size:11px;">{{TRACK2}}</div>
+                      <h2 style="font-family:Georgia,serif;font-size:20px;line-height:1.25;margin:6px 0 8px;font-weight:700;">
+                        <a href="{{ARTICLE_URL2}}" style="color:#0c0c0c;text-decoration:none;">{{TITLE2}}</a>
+                      </h2>
+                      <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 8px;">
+                        <tr>
+                          <td style="padding-right:7px;"><img src="{{AUTHOR_AVATAR2}}" alt="" height="22" style="display:block;height:22px;width:auto;border:0;" /></td>
+                          <td style="font-family:Georgia,serif;font-size:13px;color:#8a8378;">By {{AUTHOR2}}</td>
+                        </tr>
+                      </table>
+                      <p style="font-family:Georgia,serif;font-size:15px;line-height:1.5;color:#3a3a3a;margin:0;">{{DESCRIPTION2}}</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+              <td class="ee-gap" style="display:block;font-size:0;line-height:0;"><div style="width:16px;height:16px;">&nbsp;</div></td>
+              <td class="ee-card" valign="top" style="display:block;vertical-align:top;background-color:#ffffff;border:1px solid #e3ddd0;border-radius:14px;">
+                <a href="{{ARTICLE_URL3}}" style="text-decoration:none;">
+                  <img src="{{CARD_URL3}}" alt="{{TITLE3}}" width="290" style="display:block;width:100%;height:auto;border:0;border-radius:13px 13px 0 0;" />
+                </a>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="padding:16px 20px 22px;">
+                      <div style="font-family:Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#0784b5;font-weight:700;font-size:11px;">{{TRACK3}}</div>
+                      <h2 style="font-family:Georgia,serif;font-size:20px;line-height:1.25;margin:6px 0 8px;font-weight:700;">
+                        <a href="{{ARTICLE_URL3}}" style="color:#0c0c0c;text-decoration:none;">{{TITLE3}}</a>
+                      </h2>
+                      <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 8px;">
+                        <tr>
+                          <td style="padding-right:7px;"><img src="{{AUTHOR_AVATAR3}}" alt="" height="22" style="display:block;height:22px;width:auto;border:0;" /></td>
+                          <td style="font-family:Georgia,serif;font-size:13px;color:#8a8378;">By {{AUTHOR3}}</td>
+                        </tr>
+                      </table>
+                      <p style="font-family:Georgia,serif;font-size:15px;line-height:1.5;color:#3a3a3a;margin:0;">{{DESCRIPTION3}}</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
                 </tr>
               </table>
-              <p style="font-family:Georgia,serif;font-size:16px;line-height:1.55;color:#3a3a3a;margin:0 0 16px;">{{DESCRIPTION3}}</p>
-              <table role="presentation" cellpadding="0" cellspacing="0">
-                <tr>
-                  <td style="background-color:#0784b5;border-radius:8px;">
-                    <a href="{{ARTICLE_URL3}}" style="display:inline-block;padding:14px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#ffffff;text-decoration:none;font-weight:600;">Read the article&nbsp;→</a>
-                  </td>
-                </tr>
-              </table>
             </td>
           </tr>
-
-          <tr><td style="padding:28px 36px 0;"><div style="border-top:1px solid #ece8df;"></div></td></tr>
 
           <!-- footer -->
           <tr>
-            <td style="padding:18px 36px 30px;">
-              <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#9a9488;margin:0;">
+            <td style="padding:22px 8px 0;">
+              <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#8a8378;margin:0;text-align:center;">
                 You're receiving this because you subscribed to new-article alerts from The Ensemble Edit.<br />
-                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#9a9488;text-decoration:underline;">Unsubscribe</a> &nbsp;·&nbsp;
-                <a href="{{SITE_URL}}" style="color:#9a9488;text-decoration:underline;">Visit the site</a>
+                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#8a8378;text-decoration:underline;">Unsubscribe</a> &nbsp;·&nbsp;
+                <a href="{{SITE_URL}}" style="color:#8a8378;text-decoration:underline;">Visit the site</a>
               </p>
             </td>
           </tr>
 
         </table>
+        <!--[if mso]></td></tr></table><![endif]-->
 
       </td>
     </tr>
