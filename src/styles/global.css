@@ -158,6 +158,18 @@ select option {
 .prose iframe {
 	@apply my-16 mx-auto w-11/12 aspect-video rounded-xl;
 }
+.prose h2,
+.prose figure:not(.figure-right) {
+	clear: both;
+}
+@media (min-width: 1024px) {
+	.prose figure.figure-right {
+		float: right;
+		clear: right;
+		width: 36%;
+		margin: 0.5rem 0 1rem 1.5rem;
+	}
+}
 
 /* ── Pixel animations ── */
 
