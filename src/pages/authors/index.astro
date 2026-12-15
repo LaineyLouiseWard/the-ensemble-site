@@ -11,9 +11,11 @@ allPosts.forEach((post) => {
 		postCountByAuthor.set(id, (postCountByAuthor.get(id) || 0) + 1)
 	})
 })
-// First row is fixed; everyone else follows alphabetically
-const FIRST = ['julius', 'anonymous', 'muhammad']
-const rank = (id: string) => (FIRST.includes(id) ? FIRST.indexOf(id) : FIRST.length)
+// First two rows are fixed, LAST closes the list; everyone else follows alphabetically
+const FIRST = ['sarah', 'anonymous', 'muhammad', 'anton', 'julius', 'brian']
+const LAST = ['hafssa', 'oisin']
+const rank = (id: string) =>
+	FIRST.includes(id) ? FIRST.indexOf(id) : LAST.includes(id) ? FIRST.length + 1 + LAST.indexOf(id) : FIRST.length
 const authors = allAuthors.sort((a, b) => rank(a.id) - rank(b.id) || a.data.name.localeCompare(b.data.name))
 const remainder = authors.length % 3
 // remainder 1 → 1 on last row, join card pairs as 2nd item
