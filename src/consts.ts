@@ -14,6 +14,11 @@ export const TRACKS = [
 	{ slug: 'research', label: 'Research' },
 ] as const
 
+// Homepage "Latest" row: a post listed here gives its place to another post (slug: slug).
+export const HOME_LATEST_SWAPS: Record<string, string> = {
+	'ai-build-day-the-second-ecosystem-event': 'earth-day-flash-talks',
+}
+
 export const WebsiteLinks = [
 	{
 		name: 'Home',
