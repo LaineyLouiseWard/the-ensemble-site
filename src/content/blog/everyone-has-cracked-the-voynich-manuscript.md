@@ -66,11 +66,11 @@ I couldn't find a single video or top comment that names any of the women behind
 
 ## How many people wrote it?
 
-Davis's own work on the manuscript is about who wrote it. In 2020 she counted five scribes by eye, starting from one tall looped character that researchers type as *k* (it looks *nothing* like one!). She calls it a subjective analysis. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
+Davis's own work on the manuscript is about who wrote it. In 2020 she identified five scribes, starting from one tall looped character that researchers type as *k* (it looks *nothing* like one!). She calls it a subjective analysis. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
-The number matters because some believe the whole book is one huge scam, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a card with three slots cut in it produce Voynich-like text "as fast as it can be transcribed". His early results suggested one person could have filled the book in two or three months.
+The number matters to the theory that the whole book is one huge scam, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a card with three slots cut in it produce Voynich-like text "as fast as it can be transcribed". His early results suggested one person could have filled the book in two or three months.
 
-Rugg claims only that a hoax is plausible. But if the book is a hoax, it's handmade slop: text made to look like language that says nothing.
+Rugg claims only that a hoax is plausible. But if the book is a hoax, it's handmade slop, text made to look like language that says nothing.
 
 In 1976 the cryptologist Prescott Currier began a talk on the manuscript like this: "I will start out by saying that I don't have any 'solution.'" He had two findings instead. The text comes in two kinds, called A and B, in which different words are common. And in the plant pages each kind had its own handwriting. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
@@ -79,7 +79,7 @@ In 1976 the cryptologist Prescott Currier began a talk on the manuscript like th
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for A and orange for B</figcaption>
 </figure>
 
-Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels and that all the differences in the handwriting are better explained by one person writing slowly where there was room and quickly where the page was cramped.
+The Voynich researcher Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels and that all the differences in the handwriting are better explained by one person writing slowly where there was room and quickly where the page was cramped.
 
 ## From nephology to palaeography
 
@@ -122,7 +122,7 @@ The contour-hinge feature, an older handwriting measure with no neural network, 
   <figcaption>Each row is a pair of Davis's scribes. The dot is the classifier's balanced accuracy against her labels on sheets held back from training, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. So I averaged the letters on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
+I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. To test it I averaged the embeddings on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
 
 The ink only suggests different handwriting *styles* and not different *people*. Among the three of Davis's scribes I could test, it possibly points to two styles and not three. Nothing here tests the hoax idea either.
 
