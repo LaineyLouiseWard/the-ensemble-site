@@ -39,7 +39,7 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
   <figcaption>Me, looking for a semblance of media literacy in the big &rsquo;26</figcaption>
 </figure>
 
-A comment under her video calling the book "permanently undecipherable by men" has 71,000 likes. Within days creators on WitchTok (the witchy corner of TikTok) were adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book. Say one of those jars did grow the exact plant. Which word on the page could anyone now read?
+A comment under her video calling the book "permanently undecipherable by men" has 71,000 likes. Within days creators on WitchTok (the witchy corner of TikTok) were adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book. Knowing what those plants are would be real progress. But nobody has identified what grew in the jars.
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. If the knowledge was taken from women then getting it back is a group project. I wonder if a lot of this is people looking for a place to belong. Every video repeating it feels like one more person who worked it out, even if they all heard it in the same place. I think there is a psychosis here, and it starts with people being sycophantic in the communities that boost these videos, well before any chatbot comes into it.
 
