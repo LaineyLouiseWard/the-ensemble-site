@@ -26,7 +26,7 @@ Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested on
 
 ## Everyone has cracked it
 
-"The women of TikTok just solved the Voynich manuscript puzzle," she says in the announcement. In her telling it's "a women's script" and a period tracker that follows the moon. Linguists spent 125 years "completely unable to figure it out" and male historians were looking at it "the wrong way". Patriarchal religions, she adds, "destroyed this knowledge". It's a selective reading to suit a narrative, where the pictures that fit get read and the manuscript's text gets left alone.
+In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Linguists spent 125 years getting nowhere, its creator says, and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". It's a selective reading to suit a narrative, where the pictures that fit are used and the text is left alone.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
