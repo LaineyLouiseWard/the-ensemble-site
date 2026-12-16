@@ -20,7 +20,7 @@ The parchment dates to the early 1400s and there's a story that an emperor once 
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
 
-You don't have to read a book to ask how many people wrote it. For this one a handwriting expert says five. I spent some of my spare time testing that, using a neural network to compare more than six thousand of its letters.
+Unlike TikTok I haven't decoded the manuscript. But in my spare time I took a method meteorologists use to sort pictures of clouds and tried it on one claim about the book's handwriting.
 
 ## Everyone has cracked it
 
