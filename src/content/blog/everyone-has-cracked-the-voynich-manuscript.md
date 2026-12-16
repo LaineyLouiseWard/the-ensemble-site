@@ -32,11 +32,11 @@ In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
 </figure>
 
-In 2011 the researchers Charlotte Ward and David Voas [named the blend](https://repository.essex.ac.uk/7980/) of the mostly female New Age and the mostly male world of conspiracy theory. They called it *conspirituality*. They say it rests on two beliefs, that a hidden group is running things and that the rest of us are waking up to a new way of seeing. The creator's story comes close to both, with patriarchy trying to erase women's power and her viewers waking up to take it back.
+In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) *conspirituality* for the surprising intersection of the mostly female New Age and the mostly male world of conspiracy theory. They say it rests on two beliefs, that a hidden group is running things and that the rest of us are waking up to a new way of seeing. The creator's story comes close to both, with patriarchy trying to erase women's power and her viewers waking up to take it back.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
-  <figcaption>Me, looking for media literacy in the big &rsquo;26</figcaption>
+  <figcaption>Me, looking for a semblance of media literacy in the big &rsquo;26</figcaption>
 </figure>
 
 A comment under her video calling the book "permanently undecipherable by men" has 71,000 likes. Within days creators on WitchTok (the witchy corner of TikTok) were adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book. Say one of those jars did grow the exact plant. Which word on the page could anyone now read?
