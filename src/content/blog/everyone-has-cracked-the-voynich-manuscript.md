@@ -9,7 +9,7 @@ tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
 coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 ---
 
-The Voynich Manuscript is a handwritten book about six hundred years old. On one of its pages two green pools full of naked women are joined by pipes, with undeciphered text crammed in beside them.
+The Voynich Manuscript is a six-hundred-year-old handwritten book. Its pages feature strange neuron-like tubes, many, many vaguely recognisable plants, and naked ladies in mysterious green pools.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="max-width:min(100%,540px);margin-inline:auto;display:block;" />
