@@ -91,7 +91,7 @@ I thought the same trick could work on handwriting.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
-  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into 768 numbers that describe its shape</figcaption>
+  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that describe its shape</figcaption>
 </figure>
 
 So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and a ready-made image model turned it into 768 numbers. Laid out by those numbers, the letters make a map where similar shapes sit close together.
@@ -101,7 +101,7 @@ So I went looking for every *k*. A detector trained on boxes Timm himself had dr
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by shape" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed by its shape. Hover over a point to see the letter, its scribe and its page (<a href="/embeds/voynich-letters-map.html">open it full size</a>)</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page (<a href="/embeds/voynich-letters-map.html">open it full size</a>)</figcaption>
 </figure>
 
 Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple program (a classifier) on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the shapes differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
