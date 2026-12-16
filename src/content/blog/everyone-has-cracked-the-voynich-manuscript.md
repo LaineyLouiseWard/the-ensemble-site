@@ -16,7 +16,7 @@ The Voynich Manuscript is a six-hundred-year-old book, written by hand on parchm
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-The parchment dates to the early 1400s and a letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.\* The manuscript is at Yale now, the only book ever found in its script, and nobody knows what it says or what it was for.
+A letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.\* The manuscript is at Yale now, the only book ever found in its script, and nobody knows what it says or what it was for.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views and many more videos since, and it says more about the people sharing it than about the book.
 
@@ -39,13 +39,13 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
   <figcaption>Me, looking for a semblance of media literacy in the big &rsquo;26</figcaption>
 </figure>
 
-A comment under her video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon, to see whether it would grow the plants drawn in the book.
+A comment under the video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon, to see whether it would grow the plants drawn in the book.
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber, where every video repeating the claim sounds like one more person who worked it out.
 
-Now add AI, and everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever realistic-seeming jargon comes out. In a [2024 study](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) a team led by the AI researcher Mrinank Sharma found that five leading LLMs gave the same argument warmer feedback when the user said they liked it. Ask an LLM how medieval women used the book to track their periods and the period tracker came from you.
+Now add AI, and everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever plausible-sounding jargon comes out. In a [2024 study](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) a team led by the AI researcher Mrinank Sharma found that five leading LLMs gave the same argument warmer feedback when the user said they liked it. Ask an LLM how medieval women used the book to track their periods and the period tracker came from you.
 
-LLMs that do this get called *sycophantic*, or *glazing* if you've lost as many hours to TikTok research as I have. Fall far enough down that rabbit hole and the press calls it ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. I was surprised that in my experience it's not just boomers and millennials with no hobbies on Reddit falling victim to this, but young people too. I think it starts with people being sycophantic to each other in the communities that boost these videos, well before any LLM comes into it.
+LLMs that do this get called *sycophantic*, or *glazing* if you've lost as many hours to TikTok research as I have. Believe it for long enough and the press calls it ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think it starts with people being sycophantic to each other in the communities that boost these videos, well before any LLM comes into it.
 
 Some of it is anti-intellectualism. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
 
@@ -62,7 +62,7 @@ The theory isn't new either, and it has come from a man before. In 2017 a TV wri
 
 A careful version of the idea does exist. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They called it a hypothesis, which is a long way from *decoded*.
 
-I couldn't find a single video or top comment that names any of the women behind the work. My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women. Men have been making abortion law in the US, and what has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
+I couldn't find a single video or top comment that names any of the women behind the work. My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women and men have been making abortion law in the US. What has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
 
 ## How many people wrote it?
 
