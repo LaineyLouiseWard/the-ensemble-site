@@ -119,7 +119,7 @@ The contour-hinge feature, an older handwriting measure with no neural network, 
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>How often the classifier agreed with Davis. The dashed line is a coin flip</figcaption>
+  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier agreed with her labels, the bar is its 95% interval and the dashed line is the 50% of a coin flip</figcaption>
 </figure>
 
 I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. So I averaged the letters on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
