@@ -20,7 +20,7 @@ The parchment dates to the early 1400s and a letter from the 1660s says an emper
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
 
-Unlike TikTok I haven't decoded the manuscript. But in my spare time I took a method meteorologists use to sort pictures of clouds and tried it on one claim about the book's handwriting.
+Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting, using a machine-learning method I learned about in a talk from the Danish Meteorological Institute on categorising mesoscale clouds.
 
 ## Everyone has cracked it
 
