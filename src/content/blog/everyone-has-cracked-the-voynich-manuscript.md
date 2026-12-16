@@ -108,14 +108,14 @@ Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Inst
 
 The catch is that Davis's Scribe 1 wrote A and her Scribes 2 and 3 wrote almost only B. So a difference between Scribe 1 and the others could be A against B, which Davis and Timm both accept. That leaves Scribes 2 and 3, compared on B pages only.
 
-For Scribe 1 against Scribe 2 the classifier agreed with Davis 77% of the time, where a coin gets 50%. So the *k* on Scribe 1's pages is different. It is a little narrower for its height, as the picture below shows. For Scribe 2 against Scribe 3 it managed 57%, and its 95% interval (43% to 66%) includes a coin's 50%. I found no reliable difference between the two. Their B pages lie on only 18 sheets, which leaves room for a small real difference.
+Scribe 1's *k* is different. Against Scribes 2 and 3 the classifier agreed with Davis 77% and 72% of the time, where a coin gets 50%, and the picture below shows that Scribe 1's *k* is a little narrower for its height. Scribes 2 and 3 are another matter. Between them the classifier managed 57%, and its 95% interval (43% to 66%) includes a coin's 50%, so I found no reliable difference. Their B pages lie on only 18 sheets, which leaves room for a small real difference.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-The contour-hinge feature, an older handwriting measure with no neural network, gave the same picture, and so did *n*.
+The letter *n* gave the same picture.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
