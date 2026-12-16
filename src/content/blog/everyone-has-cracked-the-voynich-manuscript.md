@@ -76,7 +76,7 @@ In 1976 the cryptologist Prescott Currier began a talk on the manuscript like th
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/book-a-b.jpg" alt="The spine of the 3D book with sheets coloured blue for Currier A and orange for Currier B" />
-  <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for A and orange for B</figcaption>
+  <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
 The Voynich researcher Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels and that all the differences in the handwriting are better explained by one person writing slowly where there was room and quickly where the page was cramped.
