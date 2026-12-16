@@ -18,11 +18,11 @@ The Voynich Manuscript is a six-hundred-year-old book, written and illustrated b
 
 The parchment dates to the early 1400s and a letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.\* The manuscript is at Yale now, the only book ever found in its script, and nobody knows what it says or what it was for.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
+However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views and many more videos since, and it says more about the people sharing it than about the book.
 
 Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting, using a machine-learning method I learned about in a talk from the Danish Meteorological Institute on categorising mesoscale clouds.
 
-<p style="font-size:0.85em;opacity:0.75;">* They first met at 5 p.m. on 26 May 1944 in the chapel at the Army's codebreaking headquarters, and <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> survive.</p>
+<p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
 ## Everyone has cracked it
 
