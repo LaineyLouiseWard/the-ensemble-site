@@ -16,7 +16,7 @@ The Voynich Manuscript is a six-hundred-year-old book, written and illustrated b
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-The parchment dates to the early 1400s and a letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.<a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt" style="text-decoration:none">*</a> The manuscript is at Yale now, and nobody has found another book in the same script or worked out its contents or purpose.
+The parchment dates to the early 1400s and a letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.<a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt" style="text-decoration:none">*</a> The manuscript is at Yale now, the only book ever found in its script, and nobody knows what it says or what it was for.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
 
