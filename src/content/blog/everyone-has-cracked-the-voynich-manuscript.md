@@ -9,14 +9,14 @@ tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
 coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 ---
 
-The Voynich Manuscript is a six-hundred-year-old handwritten book. It has many, many vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools.
+The Voynich Manuscript is a six-hundred-year-old book, written and illustrated by hand on parchment like the Book of Kells. It has many, many vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="max-width:min(100%,540px);margin-inline:auto;display:block;" />
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-The parchment dates to the early 1400s and there's a story that an emperor once paid 600 ducats for the book. During the Second World War some of the codebreakers in the US Army spent their time off trying to read it.<a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt" style="text-decoration:none">*</a> The manuscript is at Yale now, and nobody has found another book in the same script or worked out its contents or purpose.
+The parchment dates to the early 1400s and a letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.<a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt" style="text-decoration:none">*</a> The manuscript is at Yale now, and nobody has found another book in the same script or worked out its contents or purpose.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
 
