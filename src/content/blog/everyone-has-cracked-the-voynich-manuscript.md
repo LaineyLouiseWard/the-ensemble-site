@@ -85,7 +85,7 @@ Torsten Timm has argued for years that the text was made by copying and changing
 
 Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
-Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about how he categorised mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into a list of numbers (an embedding), and the distance between two lists says how alike two images are.
+Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about how he categorised mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into an embedding, which is a list of numbers, and the distance between two embeddings says how alike the two images are.
 
 I thought the same trick could work on handwriting.
 
@@ -94,7 +94,7 @@ I thought the same trick could work on handwriting.
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into 768 numbers. Laid out by those numbers, the letters make a map where letters that look alike sit close together.
+So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into an embedding of 768 numbers. Laid out by their embeddings, the letters make a map where letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
