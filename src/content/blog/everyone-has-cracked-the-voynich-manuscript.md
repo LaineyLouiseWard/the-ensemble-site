@@ -20,7 +20,7 @@ A letter from the 1660s says an emperor once paid 600 ducats for the book. Durin
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views and many more videos since, and it says more about the people sharing it than about the book.
 
-Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting, using a machine-learning method I learned about in a talk from the Danish Meteorological Institute on categorising mesoscale clouds.
+Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting, using a machine-learning method I learned about in a talk from the Danish Met. Institute on categorising mesoscale clouds.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
@@ -85,7 +85,7 @@ The Voynich researcher Torsten Timm has argued for years that the text was made 
 
 Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
-Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without fixing the number of categories beforehand. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
+Leif Denby, a meteorologist at the Danish Met. Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
 
 I thought I could do the same thing with handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form separate clusters.
 
@@ -104,11 +104,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
   <figcaption>Every <em>k</em> I kept, plotted on the first two principal components of the embeddings. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I took her scribes two at a time and trained a logistic regression to guess from a letter's embedding which of the two she gave it to, then tested it on sheets it had never seen. If the letters differ, this classifier beats a coin flip. Scribes 4 and 5 left too few *k* to test.
+Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a logistic regression to guess from a letter's embedding which of two scribes she gave it to, and tested it on sheets it had never seen. Scribes 4 and 5 left too few *k* to test.
 
-The catch is that Scribe 1's pages are A and those of Scribes 2 and 3 are almost all B. So a difference between Scribe 1 and the others could just be A against B, which Davis and Timm both accept. The test that matters is Scribes 2 and 3, on B pages only.
-
-Scribe 1's *k* is different. Against Scribes 2 and 3 the classifier agreed with Davis 77% and 72% of the time, where a coin gets 50%, and the picture below shows that Scribe 1's *k* is a little narrower for its height. Between Scribes 2 and 3 it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%, so I found no reliable difference. Their B pages lie on only 18 sheets, which leaves room for a small real one.
+Scribe 1's *k* is different. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where a coin gets 50%, and the picture below shows it is a little narrower for its height. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
