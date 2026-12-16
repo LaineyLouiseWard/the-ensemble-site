@@ -91,7 +91,7 @@ I thought the same trick could work on handwriting.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
-  <figcaption>From the page, to one <em>k</em>, to 768 numbers</figcaption>
+  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into 768 numbers that describe its shape</figcaption>
 </figure>
 
 So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and a ready-made image model turned it into 768 numbers. Laid out by those numbers, the letters make a map where similar shapes sit close together.
