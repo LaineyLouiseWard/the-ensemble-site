@@ -43,7 +43,7 @@ A comment under the video calling the book "permanently undecipherable by men" h
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber, where every video repeating the claim sounds like one more person who worked it out.
 
-Now add AI, and everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever plausible-sounding jargon comes out. In a [2024 study](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) a team led by the AI researcher Mrinank Sharma found that five leading LLMs gave the same argument warmer feedback when the user said they liked it. Ask an LLM how medieval women used the book to track their periods and the period tracker came from you.
+With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever plausible-sounding jargon comes out. In a [2024 study](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) a team led by the AI researcher Mrinank Sharma found that five leading LLMs gave the same argument warmer feedback when the user said they liked it. Ask an LLM how medieval women used the book to track their periods and the period tracker came from you.
 
 LLMs that do this get called *sycophantic*, or *glazing* if you've lost as many hours to TikTok research as I have. Believe it for long enough and the press calls it ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think it starts with people being sycophantic to each other in the communities that boost these videos, well before any LLM comes into it.
 
@@ -87,14 +87,14 @@ Palaeographers, cryptographers, linguists and statisticians have all had a go at
 
 Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without fixing the number of categories beforehand. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
 
-I thought the same trick could work on handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form separate clusters.
+I applied the same method to handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form separate clusters.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-So I went looking for every *k*. Timm himself had drawn boxes round some by hand, and I trained a Faster R-CNN detector on them to find the rest. Each one was cleaned to black ink on white and scaled to the same size, which left 6,386 once the faintest tenth were dropped. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find the rest. Each one was cleaned to black ink on white and scaled to the same size, which left 6,386 once the faintest tenth were dropped. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -104,25 +104,25 @@ So I went looking for every *k*. Timm himself had drawn boxes round some by hand
   <figcaption>Every <em>k</em> I kept, plotted on the first two principal components of the embeddings. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I took her scribes two at a time and trained a logistic regression to guess from a letter's embedding which of the two she gave it to, then tested it on sheets it had never seen. If the letters differ, this classifier beats a coin flip. Scribes 4 and 5 left too few *k* to test.
+Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I took her scribes two at a time and trained a logistic regression to guess from a letter's embedding which of the two she gave it to, then tested it on sheets it had never seen. If the letters differ, this classifier does better than chance. Scribes 4 and 5 left too few *k* to test.
 
-The catch is that Scribe 1's pages are A and those of Scribes 2 and 3 are almost all B. So a difference between Scribe 1 and the others could just be A against B, which Davis and Timm both accept. The test that matters is Scribes 2 and 3, on B pages only.
+A complication is that Scribe 1's pages are A and those of Scribes 2 and 3 are almost all B. So a difference between Scribe 1 and the others could just be A against B, which Davis and Timm both accept. The test that matters is Scribes 2 and 3, on B pages only.
 
-Scribe 1's *k* is different. Against Scribes 2 and 3 the classifier agreed with Davis 77% and 72% of the time, where a coin gets 50%, and the picture below shows that Scribe 1's *k* is a little narrower for its height. Between Scribes 2 and 3 it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%, so I found no reliable difference. Their B pages lie on only 18 sheets, which leaves room for a small real one.
+Scribe 1's *k* is different. Against Scribes 2 and 3 the classifier agreed with Davis 77% and 72% of the time, where chance is 50%, and the picture below shows that Scribe 1's *k* is a little narrower for its height. Between Scribes 2 and 3 it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%, so I found no reliable difference. Their B pages lie on only 18 sheets, which leaves room for a small real one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-The letter *n* gave the same picture.
+The letter *n* gave the same result.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
   <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier matched her labels on sheets held back from training (both scribes weighted equally), the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It came back with one, a continuous spread with A pages mostly on one side and B on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
+I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
 
 The ink only suggests different handwriting *styles* and not different *people*. Among the three of Davis's scribes I could test, it possibly points to two styles and not three. Nothing here tests the hoax idea either.
 
