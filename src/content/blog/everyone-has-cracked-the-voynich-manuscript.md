@@ -56,13 +56,13 @@ Some of it is anti-intellectualism. When you don't know how a job is done, it's 
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos take for granted that the experts were men, which disregards the women who were at the forefront of this work. The NSA, the United States' code-breaking agency, published a book-length study of the manuscript in 1978, and it was written by the cryptologist Mary D'Imperio. Claire Bowern, a linguist at Yale, has measured where the text behaves like a natural language, one that people actually speak, and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read the thing and being a linguist rules her out.
+The videos take for granted that the experts were men, which disregards the women who were at the forefront of this work. The NSA, the United States' code-breaking agency, published a book-length study of the manuscript in 1978, and it was written by the cryptologist Mary D'Imperio. Claire Bowern, a linguist at Yale, has measured where the text behaves like a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read the thing and being a linguist rules her out.
 
 The theory isn't new either, and it has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. One of them was Lisa Fagin Davis, a palaeographer, which means she studies old handwriting. "I've reviewed dozens of 'solutions,'" she wrote, "and this one is just as unconvincing as the last 3,000."
 
 A careful version of the idea does exist. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They called it a hypothesis, which is a long way from *decoded*.
 
-I couldn't find a single video or top comment that names any of the women behind the work. My first thought on seeing the video was that it was reactionary. Medicine hasn't focused on women. Men have been making abortion law in the US, and what has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
+I couldn't find a single video or top comment that names any of the women behind the work. My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women. Men have been making abortion law in the US, and what has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
 
 ## How many people wrote it?
 
@@ -85,7 +85,7 @@ Torsten Timm has argued for years that the text was made by copying and changing
 
 The book is a crossroads of palaeography, cryptography, linguistics and statistics, and people tend to arrive with whatever tools their own field has. Mine came from meteorology, where the study of clouds is called nephology, and it gave me a way to look at Davis's count again.
 
-AIMSIR and Decarb-AI, two AI research centres at University College Dublin, had the privilege of having Leif Denby, a meteorologist at the Danish Meteorological Institute, come and present his work. He wanted to categorise mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each picture into a list of numbers (an embedding), and the distance between two lists says how alike two pictures are.
+AIMSIR and Decarb-AI, two AI research centres at University College Dublin, had the privilege of hosting a talk by Leif Denby, a meteorologist at the Danish Meteorological Institute. He wanted to categorise mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into a list of numbers (an embedding), and the distance between two lists says how alike two images are.
 
 I thought the same trick could work on handwriting.
 
@@ -94,7 +94,7 @@ I thought the same trick could work on handwriting.
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that describe its shape</figcaption>
 </figure>
 
-So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and a ready-made image model turned it into 768 numbers. Laid out by those numbers, the letters make a map where similar shapes sit close together.
+So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into 768 numbers. Laid out by those numbers, the letters make a map where similar shapes sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -104,25 +104,25 @@ So I went looking for every *k*. A detector trained on boxes Timm himself had dr
   <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple program (a classifier) on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the shapes differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
+Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple classifier on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the shapes differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
 
 The catch is that Davis's Scribe 1 wrote A and her Scribes 2 and 3 wrote almost only B. So a difference between Scribe 1 and the others could be A against B, which Davis and Timm both accept. That leaves Scribes 2 and 3, compared on B pages only.
 
-For Scribe 1 against Scribe 2 the classifier agreed with Davis 77% of the time, where a coin gets 50%. So the *k* on Scribe 1's pages is different. It is a little narrower for its height, as the picture below shows. For Scribe 2 against Scribe 3 it managed 57%, and its 95% range (43% to 66%) includes a coin's 50%. **I found no reliable difference between the two.** Their B pages lie on only 18 sheets, which leaves room for a small real difference.
+For Scribe 1 against Scribe 2 the classifier agreed with Davis 77% of the time, where a coin gets 50%. So the *k* on Scribe 1's pages is different. It is a little narrower for its height, as the picture below shows. For Scribe 2 against Scribe 3 it managed 57%, and its 95% interval (43% to 66%) includes a coin's 50%. **I found no reliable difference between the two.** Their B pages lie on only 18 sheets, which leaves room for a small real difference.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-An older handwriting measure with no neural network gave the same picture, and so did *n*.
+The contour-hinge feature, an older handwriting measure with no neural network, gave the same picture, and so did *n*.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
   <figcaption>How often the classifier agreed with Davis. The dashed line is a coin flip</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. So I averaged the letters on each page and let a grouping method sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
+I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. So I averaged the letters on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
 
 The ink only suggests different handwriting *styles* and not different *people*. My test used shape alone and part of Davis's case is the order of the pen strokes, so none of this shows she's wrong. Nothing here tests the hoax idea either.
 
