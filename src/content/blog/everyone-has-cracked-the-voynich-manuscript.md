@@ -91,20 +91,20 @@ I thought the same trick could work on handwriting.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
-  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that describe its shape</figcaption>
+  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into 768 numbers. Laid out by those numbers, the letters make a map where similar shapes sit close together.
+So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into 768 numbers. Laid out by those numbers, the letters make a map where letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
-    <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by shape" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
+    <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
   <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple classifier on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the shapes differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
+Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple classifier on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the letters differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
 
 The catch is that Davis's Scribe 1 wrote A and her Scribes 2 and 3 wrote almost only B. So a difference between Scribe 1 and the others could be A against B, which Davis and Timm both accept. That leaves Scribes 2 and 3, compared on B pages only.
 
@@ -119,7 +119,7 @@ The contour-hinge feature, an older handwriting measure with no neural network, 
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier agreed with her labels, the bar is its 95% interval and the dashed line is the 50% of a coin flip</figcaption>
+  <figcaption>Each row is a pair of Davis's scribes. The dot is the classifier's balanced accuracy against her labels on sheets held back from training, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
 I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. So I averaged the letters on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
@@ -130,4 +130,4 @@ The ink only suggests different handwriting *styles* and not different *people*.
 
 Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project, where the words had already been outlined, and the models I needed. I wanted to see what Davis's count looked like with far more letters and some added statistics. A lot of the effort went into checking, and much of that was against work other people had already done. AI equalises the slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
 
-All in all, the shape of *k* and *n* changes between A and B pages and I found no division beyond that, so how many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
+All in all, *k* and *n* look different on A and B pages and I found no division beyond that, so how many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
