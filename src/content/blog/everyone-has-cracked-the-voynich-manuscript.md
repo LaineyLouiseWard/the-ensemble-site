@@ -13,7 +13,7 @@ The Voynich Manuscript is a six-hundred-year-old handwritten book. It has many, 
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="max-width:min(100%,540px);margin-inline:auto;display:block;" />
-  <figcaption>Bathing women, from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
+  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
 The parchment dates to the early 1400s and there's a story that an emperor once paid 600 ducats for the book. During the Second World War some of the codebreakers in the US Army spent their time off trying to read it.<a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt" style="text-decoration:none">*</a> The manuscript is at Yale now, and nobody has found another book in the same script or worked out its contents or purpose.
