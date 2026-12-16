@@ -94,7 +94,7 @@ I thought the same trick could work on handwriting.
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-So I went looking for every *k*. A detector trained on boxes Timm himself had drawn round *k* by hand picked them out of the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into an embedding of 768 numbers. Laid out by their embeddings, the letters make a map where letters that look alike sit close together.
+So I went looking for every *k*. I trained a Faster R-CNN detector on boxes Timm himself had drawn round *k* by hand, and it picked them out of the page scans. I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into an embedding of 768 numbers. Laid out by their embeddings, the letters make a map where letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
