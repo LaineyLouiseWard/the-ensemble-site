@@ -16,7 +16,7 @@ The Voynich Manuscript is a six-hundred-year-old handwritten book. It has many, 
   <figcaption>Bathing women, from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-The parchment dates to the early 1400s and there's a story that an emperor once paid 600 ducats for the book. During the Second World War some of the codebreakers in the US Army spent their time off trying to read it. Nobody has found another book in the same script. The manuscript is at Yale now, where the people who keep it have yet to say much about the contents or purpose of the book.
+The parchment dates to the early 1400s and there's a story that an emperor once paid 600 ducats for the book. During the Second World War some of the codebreakers in the US Army spent their time off trying to read it.[\*](https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt) Nobody has found another book in the same script. The manuscript is at Yale now, where the people who keep it have yet to say much about the contents or purpose of the book.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video is now at 4.4 million views.
 
