@@ -101,7 +101,7 @@ So I went looking for every *k*. A detector trained on boxes Timm himself had dr
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by shape" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page (<a href="/embeds/voynich-letters-map.html">open it full size</a>)</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
 Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple program (a classifier) on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the shapes differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
