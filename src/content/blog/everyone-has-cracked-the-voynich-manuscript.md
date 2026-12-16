@@ -83,9 +83,9 @@ Torsten Timm has argued for years that the text was made by copying and changing
 
 ## From nephology to palaeography
 
-The book is a crossroads of palaeography, cryptography, linguistics and statistics, and people tend to arrive with whatever tools their own field has. Mine came from meteorology, where the study of clouds is called nephology, and it gave me a way to look at Davis's count again.
+Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
-AIMSIR and Decarb-AI, two AI research centres at University College Dublin, had the privilege of hosting a talk by Leif Denby, a meteorologist at the Danish Meteorological Institute. He wanted to categorise mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into a list of numbers (an embedding), and the distance between two lists says how alike two images are.
+Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about how he categorised mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into a list of numbers (an embedding), and the distance between two lists says how alike two images are.
 
 I thought the same trick could work on handwriting.
 
