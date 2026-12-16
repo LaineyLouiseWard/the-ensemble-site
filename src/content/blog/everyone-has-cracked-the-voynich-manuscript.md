@@ -85,7 +85,7 @@ The Voynich researcher Torsten Timm has argued for years that the text was made 
 
 Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
-Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about how he categorised mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into an embedding, which is a list of numbers, and the distance between two embeddings says how alike the two images are.
+Leif Denby, a meteorologist at the Danish Meteorological Institute, came to UCD and gave a talk about how he categorised mesoscale cloud patterns in satellite images without deciding beforehand how many categories there were. A neural network turns each image into an embedding, which is a vector of numbers, and the distance between two embeddings says how alike the two images are.
 
 I thought the same trick could work on handwriting.
 
@@ -94,17 +94,17 @@ I thought the same trick could work on handwriting.
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-So I went looking for every *k*. Timm himself had drawn boxes round some of them by hand. I trained a Faster R-CNN detector on his boxes to find the rest in the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into an embedding of 768 numbers. Laid out by their embeddings, the letters make a map where letters that look alike sit close together.
+So I went looking for every *k*. Timm himself had drawn boxes round some of them by hand. I trained a Faster R-CNN detector on his boxes to find the rest in the page scans, and I kept 6,386. I made each one the same size so that shape and not size was compared, and DINOv3, Meta's pretrained image model, turned it into an embedding of 768 numbers. Plotted on the first two principal components of those embeddings, the letters make a map where letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed by its embedding. Hover over a point to see the letter, its scribe and its page</figcaption>
+  <figcaption>Every <em>k</em> I kept, plotted on the first two principal components of the embeddings. Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a simple classifier on her labels to tell two of her scribes apart, then tested it on sheets it had never seen. If the letters differ, it should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
+Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a logistic regression on the embeddings to tell two of her scribes apart by her labels, then tested it on sheets it had never seen. If the letters differ, this classifier should beat a coin flip. Scribes 4 and 5 left too few *k* to test.
 
 The catch is that Davis's Scribe 1 wrote A and her Scribes 2 and 3 wrote almost only B. So a difference between Scribe 1 and the others could be A against B, which Davis and Timm both accept. That leaves Scribes 2 and 3, compared on B pages only.
 
@@ -119,7 +119,7 @@ The letter *n* gave the same picture.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>Each row is a pair of Davis's scribes. The dot is the classifier's balanced accuracy against her labels on sheets held back from training, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
+  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier matched her labels on sheets held back from training (both scribes weighted equally), the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
 I had been hoping the scribes would sit far apart on that map and that I'd get as clear a result as Leif. To test it I averaged the embeddings on each page and let a Gaussian mixture model sort the pages with no scribe labels. It found one group, a continuous spread with A pages mostly on one side and B pages on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, because it also merges Scribes 1 and 2, whose letters can be told apart.
