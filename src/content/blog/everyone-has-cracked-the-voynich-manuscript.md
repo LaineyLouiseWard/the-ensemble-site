@@ -103,14 +103,14 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink after cleaning, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters had too little ink after cleaning and were left out of the tests</figcaption>
 </figure>
 
 The test takes Davis's scribes in pairs. For each pair I trained a logistic regression, a simple classifier that separates two groups of points with a flat boundary, to tell one scribe's letters from the other's by their embeddings. I then tried it on sheets it had never seen. If the two scribes wrote differently, it should match Davis's labels more often than a coin would. Scribes 4 and 5 left too few *k* to test.
