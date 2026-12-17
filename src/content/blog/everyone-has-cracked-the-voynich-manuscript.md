@@ -61,7 +61,7 @@ Voynich researchers now get so many theories from people and "their AIs" that th
 
 The videos assume the experts were men, when women have been at the forefront of this work. In 1978 the cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
+VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
 A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters".
 
@@ -76,7 +76,7 @@ Davis is one of those women, and her best-known claim is about who wrote the man
   <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
 </figure>
 
-The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a Cardan grille, a card with three slots cut in it, produce Voynich-like text. His early results suggested one person could have filled the book in two or three months. So a single writer would fit a hoax. And if the book is a hoax, it's human slop (how ironic!), text made to look like language that says nothing.
+The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
 
 The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
