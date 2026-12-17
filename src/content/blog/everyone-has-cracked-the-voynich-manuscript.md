@@ -54,7 +54,7 @@ Voynich researchers now get so many theories from people and "their AIs" that th
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos take for granted that the experts were men, which disregards the women who were at the forefront of this work. The NSA, the United States' code-breaking agency, published a book-length study of the manuscript in 1978, and it was written by the cryptologist Mary D'Imperio. Claire Bowern, a linguist at Yale, has measured where the text behaves like a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read the thing and being a linguist rules her out.
+The videos take for granted that the experts were men, which disregards the women who were at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read it, and being a linguist disqualifies her.
 
 The theory isn't new either, and it has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. One of them was Lisa Fagin Davis, a palaeographer, which means she studies old handwriting. "I've reviewed dozens of 'solutions,'" she wrote, "and this one is just as unconvincing as the last 3,000."
 
