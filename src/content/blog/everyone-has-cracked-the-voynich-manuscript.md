@@ -16,11 +16,11 @@ The Voynich Manuscript is a fifteenth-century manuscript written on parchment, m
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough at the time to buy a scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Its text is in a script found in no other book, and Yale, where it sits now, still doesn't know what it says or what it was for.
+People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Its text is in a script found in no other book, and Yale, where it sits now, still doesn't know what it says or what it was for.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views and many more videos since, and it says more about the people sharing it than about the book.
+However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. Together they say more about the people sharing them than about the book.
 
-Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting, using a machine-learning method I learned about in a talk from the Danish Met. Institute on categorising mesoscale clouds.
+Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting. I used a machine-learning method I learned about in a talk from the Danish Met. Institute on categorising mesoscale clouds.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
@@ -39,7 +39,7 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
   <figcaption>Me, looking for a semblance of media literacy in the big &rsquo;26</figcaption>
 </figure>
 
-A comment under the video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon, to see whether it would grow the plants drawn in the book.
+A comment under the video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book.
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber, where every video repeating the claim sounds like one more person who worked it out.
 
@@ -79,7 +79,7 @@ In 1976 the cryptologist Prescott Currier began a talk on the manuscript like th
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
-The Voynich researcher Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels and that all the differences in the handwriting are better explained by one person writing slowly where there was room and quickly where the page was cramped.
+The Voynich researcher Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
 
 ## From nephology to palaeography
 
@@ -106,7 +106,7 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
 
 Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a logistic regression to guess from a letter's embedding which of two scribes she gave it to, and tested it on sheets it had never seen. Scribes 4 and 5 left too few *k* to test.
 
-Scribe 1's *k* is different. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where a coin gets 50%, and the picture below shows it is a little narrower for its height. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where a coin gets 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
@@ -120,7 +120,7 @@ The letter *n* gave the same result.
   <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier matched her labels on sheets held back from training (both scribes weighted equally), the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other, although I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
+I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Then again, I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
 
 The ink only suggests different handwriting *styles* and not different *people*. Among the three of Davis's scribes I could test, it possibly points to two styles and not three. Nothing here tests the hoax idea either.
 
@@ -128,4 +128,4 @@ The ink only suggests different handwriting *styles* and not different *people*.
 
 Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project, where the words had already been outlined, and the models I needed. I wanted to see what Davis's count looked like with far more letters and some added statistics. A lot of the effort went into checking, and much of that was against work other people had already done. AI equalises the slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
 
-All in all, *k* and *n* look different on A and B pages and I found no division beyond that, so how many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
+All in all, *k* and *n* look different on A and B pages, and I found no division beyond that. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
