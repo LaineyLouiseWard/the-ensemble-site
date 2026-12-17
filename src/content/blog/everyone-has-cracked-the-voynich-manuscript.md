@@ -96,7 +96,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embedding vectors that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter their own way, its embeddings should form distinct clusters.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embedding vectors that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters. The test is of handwriting styles and not of people, since one person can write in more than one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -131,7 +131,7 @@ The letter *n* gave the same result.
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Then again, I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
 
-The ink only suggests different handwriting *styles* and not different *people*. Among the three of Davis's scribes I could test, it possibly points to two styles and not three. Nothing here tests the hoax idea either.
+Among the three of Davis's scribes I could test, the ink possibly points to two handwriting styles and not three.
 
 ## The great equaliser
 
