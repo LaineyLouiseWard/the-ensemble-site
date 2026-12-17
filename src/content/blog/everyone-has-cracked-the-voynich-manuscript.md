@@ -61,7 +61,7 @@ Voynich researchers now get so many theories from people and "their AIs" that th
 
 The videos assume the experts were men, when women have been at the forefront of this work. In 1978 the cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
+The idea behind VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
 A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters".
 
@@ -103,7 +103,7 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find the rest. Each one was cleaned to black ink on white. I left out the faintest tenth, the ones with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the faintest tenth, the ones with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -131,8 +131,8 @@ The letter *n* gave the same result.
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. That fits the classifier's result. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could test, the ink possibly points to two handwriting styles and not three. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
+Among the three of Davis's scribes I could test, the classifier possibly points to two handwriting styles and not three. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. I wanted to see what Davis's count looked like with far more letters and some added statistics. Most of the effort went into checking it against the work of the people who came before me. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
