@@ -89,11 +89,16 @@ To add to the mix, the Voynich researcher Torsten Timm thinks there was only one
 
 ## From nephology to palaeography
 
-For a century this book has been one long argument between palaeographers, cryptographers, linguists and statisticians. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
+For a century this book has been one long argument between palaeographers, cryptographers, linguists and statisticians. I wanted to step into the ring as a meteorologist.
 
-Leif Denby, who works at the Danish Met. Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
+<figure class="figure-right">
+  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/denby-clouds.png" alt="A grid of satellite images of clouds over the ocean in four columns, each column a different kind of cloud pattern" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
+  <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
+</figure>
 
-I thought I could do the same thing with handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form separate clusters.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embedding vectors that sit close together, so they fall into clusters, and the clusters are the categories.
+
+I thought I could do the same thing with handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form distinct clusters.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -107,10 +112,10 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, plotted on the first two principal components of the embeddings. Hover over a point to see the letter, its scribe and its page</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-Nobody knows who wrote which page, so I couldn't mark Davis right or wrong. Instead I trained a logistic regression to guess from a letter's embedding which of two scribes she gave it to, and tested it on sheets it had never seen. Scribes 4 and 5 left too few *k* to test.
+To test Davis's scribes two at a time, I trained a logistic regression to guess from a letter's embedding which of the two she gave it to, and tested it on sheets it had never seen. Scribes 4 and 5 left too few *k* to test.
 
 Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where a coin gets 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
 
