@@ -41,11 +41,13 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
-The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber.
+The video flatters its viewers. It hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber.
 
-With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever comes out. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think these communities are more at risk than most from LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have, and at the extreme end from ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). They were being sycophantic to each other well before any LLM came into it, and I suspect a lack of media literacy and a lack of AI literacy overlap.
+With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever comes out. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think these communities are more at risk than most from LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have, and at the extreme end from ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). They were being sycophantic to each other well before any LLM came into it.
 
-The theories end up with the people who study the book. Voynich researchers now get so many from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. Some of it is anti-intellectualism. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
+People fall for it, I suspect, where a lack of media literacy and a lack of AI literacy overlap. Some of it is anti-intellectualism too. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
+
+Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
 ## Women behind the work
 
