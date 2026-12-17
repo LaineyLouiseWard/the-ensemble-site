@@ -18,9 +18,9 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. Together they say more about the people sharing them than about the book.
+However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
 
-Unlike TikTok I haven't decoded the manuscript. But in my spare time I tested one claim about its handwriting. I used a machine-learning method I learned about in a talk from the Danish Met. Institute on categorising mesoscale clouds.
+I haven't decoded the manuscript, but a talk by the meteorologist Leif Denby on categorising mesoscale clouds gave me a way to test one claim about its handwriting.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
@@ -85,7 +85,7 @@ The Voynich researcher Torsten Timm has argued for years that the text was made 
 
 Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
-Leif Denby, a meteorologist at the Danish Met. Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
+Leif Denby, who works at the Danish Met. Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
 
 I thought I could do the same thing with handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form separate clusters.
 
