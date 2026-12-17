@@ -16,7 +16,7 @@ The Voynich Manuscript is a fifteenth-century manuscript written on parchment, m
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-A letter from the 1660s says an emperor once paid 600 ducats for the book. During the Second World War a team of codebreakers working for the US Army spent their time off trying to read it.\* The manuscript is at Yale now, the only book ever found in its script, and nobody knows what it says or what it was for.
+Its text is in a script found in no other book, and nobody has ever been able to read it. Even so, a letter from the 1660s says an emperor once paid 600 ducats for it, about two kilos of gold. During the Second World War a team of codebreakers working for the US Army spent their time off on it and couldn't crack it.\* The manuscript is at Yale now, and still nobody knows what it says or what it was for.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views and many more videos since, and it says more about the people sharing it than about the book.
 
