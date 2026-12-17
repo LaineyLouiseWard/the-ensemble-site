@@ -78,18 +78,18 @@ Davis is one of those women, and her best-known claim is about who wrote the man
 
 The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a Cardan grille, a card with three slots cut in it, produce Voynich-like text. His early results suggested one person could have filled the book in two or three months. So a single writer would fit a hoax. And if the book is a hoax, it's human slop (how ironic!), text made to look like language that says nothing.
 
-In 1976 the cryptologist Prescott Currier began a talk on the manuscript like this: "I will start out by saying that I don't have any 'solution.'" He had two findings instead. The text comes in two kinds, called A and B, in which different words are common. And in the plant pages each kind had its own handwriting. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
+The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/book-a-b.jpg" alt="The spine of the 3D book with sheets coloured blue for Currier A and orange for Currier B" />
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
-The Voynich researcher Torsten Timm has argued for years that the text was made by copying and changing its own words. In 2026 he disagreed with Davis in a paper he posted online, "One Hand, Five Labels". He argues that her first two scribes are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
+To add to the mix, the Voynich researcher Torsten Timm thinks there was only one writer. He has argued for years that the text was made by copying and changing its own words, and in 2026 he took on Davis in a paper he posted online, "One Hand, Five Labels". Her first two scribes, he argues, are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
 
 ## From nephology to palaeography
 
-Palaeographers, cryptographers, linguists and statisticians have all had a go at the book. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
+For a century this book has been one long argument between palaeographers, cryptographers, linguists and statisticians. I came at it from meteorology, where the study of clouds is called nephology, and that gave me a way to look at Davis's count again.
 
 Leif Denby, who works at the Danish Met. Institute, came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers), similar images get nearby embeddings, and the categories are the clusters.
 
