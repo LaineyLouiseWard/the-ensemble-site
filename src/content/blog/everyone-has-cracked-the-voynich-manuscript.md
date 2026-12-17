@@ -103,7 +103,7 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the faintest tenth, the ones with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
