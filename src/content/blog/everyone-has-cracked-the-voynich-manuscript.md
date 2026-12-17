@@ -63,9 +63,9 @@ The videos assume the experts were men, when women have been at the forefront of
 
 VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
-A careful version of the idea does exist. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They called it a hypothesis, which is a long way from *decoded*.
+A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A Bavarian physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters". They call it a hypothesis and claim no translation, which is a long way from *decoded*.
 
-My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women and men have been making abortion law in the US. What has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
+I read the videos as a backlash against men. Medicine has long neglected women, and in the US men have been writing abortion law, so a deep distrust of men has taken hold. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it is anger at men being used to override the foundational work done by women.
 
 ## How many people wrote it?
 
