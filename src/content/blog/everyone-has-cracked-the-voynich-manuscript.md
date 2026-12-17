@@ -12,8 +12,11 @@ coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script found in no other book.
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="max-width:min(100%,540px);margin-inline:auto;display:block;" />
-  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;align-items:start;max-width:min(100%,640px);margin-inline:auto;">
+    <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="width:100%;height:auto;margin:0;" />
+    <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/shrek-book.jpg" alt="The storybook from the opening of Shrek, open at an illuminated page that reads once upon a time there was a lovely princess" style="width:100%;height:auto;margin:0;" />
+  </div>
+  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book, beside the storybook that opens <em>Shrek</em> (2001)</figcaption>
 </figure>
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
@@ -32,7 +35,9 @@ In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
 </figure>
 
-Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book.
+Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see whether it would grow the plants drawn in the book.
+
+<p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
 In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) *conspirituality* for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. VoynichTok fits in that little wedge.
 
