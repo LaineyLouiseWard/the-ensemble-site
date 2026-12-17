@@ -110,12 +110,12 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B</figcaption>
 </figure>
 
 The test takes Davis's scribes in pairs. For each pair I trained a logistic regression, a simple classifier that separates two groups of points with a flat boundary, to tell one scribe's letters from the other's by their embeddings. I then tried it on sheets it had never seen. If the two scribes wrote differently, it should match Davis's labels more often than a coin would. Scribes 4 and 5 left too few *k* to test.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where chance is 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where guessing at random would get 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% interval of 43% to 66%, which includes 50%. So I found no reliable difference, though their B pages lie on only 18 sheets of parchment, so a small one could have been missed.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
@@ -129,7 +129,7 @@ The letter *n* gave the same result.
   <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier matched her labels on sheets held back from training (both scribes weighted equally), the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Then again, I suppose Leif found a continuum too. That doesn't settle the number of writers, since it also merges Scribes 1 and 2, whose letters the classifier could tell apart.
+I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. That fits the classifier's result. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
 Among the three of Davis's scribes I could test, the ink possibly points to two handwriting styles and not three.
 
