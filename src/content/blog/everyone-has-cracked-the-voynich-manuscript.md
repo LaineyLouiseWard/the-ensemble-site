@@ -96,16 +96,14 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embedding vectors that sit close together, so they fall into clusters, and the clusters are the categories.
-
-I thought I could do the same thing with handwriting. If Davis's scribes each wrote a letter their own way, its embeddings should form distinct clusters.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embedding vectors that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter their own way, its embeddings should form distinct clusters.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find the rest. Each one was cleaned to black ink on white and scaled to the same size, which left 6,386 once the faintest tenth were dropped. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find the rest. Each one was cleaned to black ink on white. I left out the faintest tenth, the ones with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -115,9 +113,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
   <figcaption>Every <em>k</em> I kept, placed along the two directions in which the embeddings vary most (their first two principal components). Hover over a point to see the letter, its scribe and its page</figcaption>
 </figure>
 
-To test Davis's scribes two at a time, I trained a logistic regression to guess from a letter's embedding which of the two she gave it to, and tested it on sheets it had never seen. Scribes 4 and 5 left too few *k* to test.
+The test takes Davis's scribes in pairs. For each pair I trained a logistic regression, a simple classifier that separates two groups of points with a flat boundary, to tell one scribe's letters from the other's by their embeddings. I then tried it on sheets it had never seen. If the two scribes wrote differently, it should match Davis's labels more often than a coin would. Scribes 4 and 5 left too few *k* to test.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where a coin gets 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3, where chance is 50%. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, with a 95% bootstrap interval (43% to 66%) that includes 50%. So I found no reliable difference, though 18 sheets leave room for a small one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
