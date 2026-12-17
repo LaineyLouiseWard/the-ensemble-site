@@ -131,10 +131,8 @@ The letter *n* gave the same result.
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. That fits the classifier's result. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could test, the ink possibly points to two handwriting styles and not three.
+Among the three of Davis's scribes I could test, the ink possibly points to two handwriting styles and not three. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project, where the words had already been outlined, and the models I needed. I wanted to see what Davis's count looked like with far more letters and some added statistics. A lot of the effort went into checking, and much of that was against work other people had already done. AI equalises the slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
-
-All in all, *k* and *n* look different on A and B pages, and I found no division beyond that. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. I wanted to see what Davis's count looked like with far more letters and some added statistics. Most of the effort went into checking it against the work of the people who came before me. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
