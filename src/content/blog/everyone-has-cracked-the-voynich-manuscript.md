@@ -32,22 +32,22 @@ In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
 </figure>
 
-In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) *conspirituality* for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. The video and the trend it started basically fit in that little wedge.
+A comment under the video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book.
+
+In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) *conspirituality* for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. The video, the comments and the moon water basically fit in that little wedge.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
   <figcaption>Me, looking for a semblance of media literacy in the big &rsquo;26</figcaption>
 </figure>
 
-A comment under the video calling the book "permanently undecipherable by men" has 71,000 likes. Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water", which is water left out under the moon. They wanted to see whether it would grow the plants drawn in the book.
-
-The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber, where every video repeating the claim sounds like one more person who worked it out.
+The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber.
 
 With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever plausible-sounding jargon comes out. Ask an LLM how medieval women used the book to track their periods and the period tracker came from you.
 
-LLMs that do this get called [*sycophantic*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Believe it for long enough and the press calls it ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think it starts with people being sycophantic to each other in the communities that boost these videos, well before any LLM comes into it.
+LLMs that do this get called [*sycophantic*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Believe it for long enough and the press calls it ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think it starts with people being sycophantic to each other in the communities that boost these videos, well before any LLM comes into it.
 
-Some of it is anti-intellectualism. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
+All of this lands on the people who study the book. Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket. Some of it is anti-intellectualism. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
 
 ## Women behind the work
 
