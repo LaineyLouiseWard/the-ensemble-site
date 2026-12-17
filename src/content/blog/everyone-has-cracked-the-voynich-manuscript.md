@@ -26,7 +26,7 @@ I haven't decoded the manuscript, but a talk by the meteorologist Leif Denby on 
 
 ## Everyone has cracked it
 
-In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Linguists spent 125 years getting nowhere, its creator says, and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". It's a selective reading to suit a narrative, where the pictures that fit are used and the text is left alone.
+In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Linguists spent 125 years getting nowhere, its creator says, and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". Her reading comes from the pictures, and the text is left alone.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
@@ -43,7 +43,7 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
 
 The video flatters its viewers. It hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. From there it's an echo chamber.
 
-With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever comes out. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. I think these communities are more at risk than most from LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have, and at the extreme end from ["AI psychosis"](https://news.harvard.edu/gazette/story/2026/04/what-to-make-of-ai-psychosis/). They were being sycophantic to each other well before any LLM came into it.
+With AI, everyone in that echo chamber has a private one as well. Someone can just ask an LLM to translate the manuscript and believe whatever comes out. I'd assumed this was for bored people on Reddit, and was surprised to see young people falling for it too. These communities are sycophantic to begin with, so I think they are more likely than most to fall victim to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have.
 
 People fall for it, I suspect, where a lack of media literacy and a lack of AI literacy overlap. Some of it is anti-intellectualism too. When you don't know how a job is done, it's easy to believe the people doing it missed something obvious, and to skip the nuance and the years people have put into understanding this manuscript.
 
