@@ -9,14 +9,14 @@ tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
 coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 ---
 
-The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools.
+The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script found in no other book.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="max-width:min(100%,540px);margin-inline:auto;display:block;" />
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book</figcaption>
 </figure>
 
-People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Its text is in a script found in no other book, and Yale, where it sits now, still doesn't know what it says or what it was for.
+People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. Together they say more about the people sharing them than about the book.
 
