@@ -100,7 +100,7 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
-  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
+  <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
 Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the faintest tenth, the ones with the least ink, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. Plotted on their first two principal components, letters that look alike sit close together.
@@ -131,7 +131,7 @@ The letter *n* gave the same result.
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. That fits the classifier's result. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could test, the classifier possibly points to two handwriting styles and not three. How many people wrote the book is still open. The code is on [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings).
+Among the three of Davis's scribes I could test, the classifier possibly points to two handwriting styles and not three. How many people wrote the book is still open.
 
 ## The great equaliser
 
