@@ -63,17 +63,20 @@ The videos assume the experts were men, when women have been at the forefront of
 
 VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
-A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A Bavarian physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters". They call it a hypothesis and claim no translation, which is a long way from *decoded*.
+A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters".
 
-I read the videos as a backlash against men. Medicine has long neglected women, and in the US men have been writing abortion law, so a deep distrust of men has taken hold. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it is anger at men being used to override the foundational work done by women.
+Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it is anger at men being used to override the foundational work done by women.
 
 ## How many people wrote it?
 
-Much of Davis's best-known work is on who wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. She calls it a subjective analysis. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
+Davis is one of those women, and her best-known claim is about who wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
-The number matters because the book may be unreadable on purpose. One theory is that the whole thing is a scam, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a card with three slots cut in it produce Voynich-like text "as fast as it can be transcribed". His early results suggested one person could have filled the book in two or three months.
+<figure class="figure-right">
+  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/rugg-grille.png" alt="A blue card with three holes cut in it, lying on a handwritten table of Voynich syllables" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
+  <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
+</figure>
 
-Rugg claims only that a hoax is plausible. But if the book is a hoax, it's handmade slop, text made to look like language that says nothing.
+The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a Cardan grille, a card with three slots cut in it, produce Voynich-like text. His early results suggested one person could have filled the book in two or three months. So a single writer would fit a hoax. And if the book is a hoax, it's human slop (how ironic!), text made to look like language that says nothing.
 
 In 1976 the cryptologist Prescott Currier began a talk on the manuscript like this: "I will start out by saying that I don't have any 'solution.'" He had two findings instead. The text comes in two kinds, called A and B, in which different words are common. And in the plant pages each kind had its own handwriting. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
