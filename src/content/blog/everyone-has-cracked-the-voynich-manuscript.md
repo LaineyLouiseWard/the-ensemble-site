@@ -54,13 +54,13 @@ Voynich researchers now get so many theories from people and "their AIs" that th
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos take for granted that the experts were men, which disregards the women who were at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read it, and being a linguist disqualifies her.
+The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read it, and being a linguist disqualifies her.
 
-The theory isn't new either, and it has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. One of them was Lisa Fagin Davis, a palaeographer, which means she studies old handwriting. "I've reviewed dozens of 'solutions,'" she wrote, "and this one is just as unconvincing as the last 3,000."
+VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. One of them was Lisa Fagin Davis, a palaeographer, which means she studies old handwriting. "I've reviewed dozens of 'solutions,'" she wrote, "and this one is just as unconvincing as the last 3,000."
 
 A careful version of the idea does exist. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They called it a hypothesis, which is a long way from *decoded*.
 
-I couldn't find a single video or top comment that names any of the women behind the work. My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women and men have been making abortion law in the US. What has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
+My first thought on seeing the video was that it was a backlash. Medicine hasn't focused on women and men have been making abortion law in the US. What has taken hold in the media is a deep distrust of men. It's a pile-on first and questions later. To me, it is hatred of men used to override the foundational work done by women.
 
 ## How many people wrote it?
 
