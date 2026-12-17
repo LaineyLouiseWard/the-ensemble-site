@@ -16,7 +16,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
     <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="width:100%;height:auto;margin:0;" />
     <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/shrek-book.jpg" alt="The storybook from the opening of Shrek, open at an illuminated page that reads once upon a time there was a lovely princess" style="width:100%;height:auto;margin:0;" />
   </div>
-  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book, beside the storybook that opens <em>Shrek</em> (2001)</figcaption>
+  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book, not to be confused with the storybook that opens <em>Shrek</em> (2001)</figcaption>
 </figure>
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
@@ -59,9 +59,9 @@ Voynich researchers now get so many theories from people and "their AIs" that th
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where is Bowern supposed to fit in all this? Being a woman apparently qualifies her to read it, and being a linguist disqualifies her.
+The videos assume the experts were men, when women have been at the forefront of this work. In 1978 the cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. One of them was the palaeographer Lisa Fagin Davis. "I've reviewed dozens of 'solutions,'" she wrote, "and this one is just as unconvincing as the last 3,000."
+VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a health manual for well-to-do women. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
 A careful version of the idea does exist. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They called it a hypothesis, which is a long way from *decoded*.
 
