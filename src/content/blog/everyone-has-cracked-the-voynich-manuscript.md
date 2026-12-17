@@ -20,7 +20,7 @@ People have been throwing money and time at this book for centuries. A letter fr
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
 
-I haven't decoded the manuscript, but a talk by the meteorologist Leif Denby on categorising mesoscale clouds gave me a way to test one claim about its handwriting.
+I haven't decoded the manuscript, but a talk by the meteorologist Leif Denby on categorising mesoscale clouds inspired me to test one claim about its handwriting.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
