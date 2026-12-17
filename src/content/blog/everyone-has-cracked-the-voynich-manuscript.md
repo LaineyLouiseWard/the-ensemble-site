@@ -69,9 +69,9 @@ I read the videos as a backlash against men. Medicine has long neglected women, 
 
 ## How many people wrote it?
 
-Davis's own work on the manuscript is about who wrote it. In 2020 she identified five scribes, starting from one tall looped character that researchers type as *k* (it looks *nothing* like one!). She calls it a subjective analysis. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
+Much of Davis's best-known work is on who wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. She calls it a subjective analysis. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
-The number matters to the theory that the whole book is one huge scam, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a card with three slots cut in it produce Voynich-like text "as fast as it can be transcribed". His early results suggested one person could have filled the book in two or three months.
+The number matters because the book may be unreadable on purpose. One theory is that the whole thing is a scam, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a table of syllables and a card with three slots cut in it produce Voynich-like text "as fast as it can be transcribed". His early results suggested one person could have filled the book in two or three months.
 
 Rugg claims only that a hoax is plausible. But if the book is a hoax, it's handmade slop, text made to look like language that says nothing.
 
