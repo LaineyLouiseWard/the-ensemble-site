@@ -85,7 +85,7 @@ The evidence for more than one writer goes back to 1976, when the cryptologist P
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
-To add to the mix, the Voynich researcher Torsten Timm thinks there was only one writer. He has argued for years that the text was made by copying and changing its own words, and in 2026 he took on Davis in a paper he posted online, "One Hand, Five Labels". Her first two scribes, he argues, are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
+To add to the mix, the Voynich researcher Torsten Timm thinks there was only one writer. In a 2026 paper he posted online, ["One Hand, Five Labels"](https://zenodo.org/records/19169450), he argues that Davis's first two scribes are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
 
 ## From nephology to palaeography
 
