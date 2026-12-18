@@ -117,8 +117,6 @@ If scribes have tells, a classifier should be able to learn them, so I trained o
 
 Scribe 1's pages are A, and those of Scribes 2 and 3 are almost all B. First I compared Scribe 1 with each of the other two, and the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. The shuffles averaged 50% and none got that high. Scribe 1's *k* is a little narrower for its height in the picture below, but that may only be the difference between A and B. The second comparison keeps to B pages, Scribe 2 against Scribe 3, and there it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference between those two, though their B pages lie on only 18 sheets, so a small one could have been missed.\*
 
-<p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
-
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
@@ -132,6 +130,8 @@ Scribe 1's pages are A, and those of Scribes 2 and 3 are almost all B. First I c
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
 The one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
+
+<p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
 
 ## The great equaliser
 
