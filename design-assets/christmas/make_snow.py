@@ -1,6 +1,6 @@
 """Snowy versions of the hero's land (3.png) and foreground (4.png) layers.
 Only the ground changes: its greens are swapped for snow shades. Trees and bushes stay as drawn.
-A snowman and a small lit cabin stand on the far snow, behind the line the characters walk along."""
+The snowman and the small lit cabin are saved as their own pictures."""
 import sys
 from PIL import Image
 
@@ -92,8 +92,6 @@ def layer3():
             c = px[x, y]
             if c[3] and hexof(c) in LAND3:
                 px[x, y] = h(LAND3[hexof(c)]) + (c[3],)
-    stamp(px, SNOWMAN, 400, 243)     # a little behind the line the characters walk along
-    stamp(px, CABIN, 118, 238)       # further back, out on the snow in front of the tree line
     im.save(f'{OUT}/3.png')
 
 
@@ -127,4 +125,14 @@ def layer4():
     im.save(f'{OUT}/4.png')
 
 
-layer3(); layer4()
+
+
+def sprite(grid, name):
+    """The snowman and the cabin are separate pictures, so the page can make them links.
+    On the land layer they sit at x 393, y 222 (snowman) and x 106, y 225 (cabin); see SCENERY in ParallaxHero.astro."""
+    im = Image.new('RGBA', (len(grid[0]), len(grid)), (0, 0, 0, 0))
+    stamp(im.load(), grid, len(grid[0]) // 2, len(grid) - 1)
+    im.save(f'{OUT}/{name}')
+
+
+layer3(); layer4(); sprite(SNOWMAN, 'snowman.png'); sprite(CABIN, 'cabin.png')
