@@ -29,7 +29,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 ## Everyone has cracked it
 
-In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Its creator says male historians were looking at it the wrong way, so linguists spent 125 years getting nowhere. Patriarchal religions, she adds, "destroyed this knowledge".
+[The video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) calls the book "a women's script" and a period tracker that follows the moon. Its creator says male historians were looking at it the wrong way, so linguists spent 125 years getting nowhere. Patriarchal religions, she adds, "destroyed this knowledge".
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
@@ -39,14 +39,14 @@ Within days WitchTok (the witchy corner of TikTok) was full of creators adding p
 
 VoynichTok fits in a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
-Behind the videos is a community with a deep distrust of men, and it has its reasons. Research into women's reproductive health is [underfunded](https://www.nature.com/articles/d41586-023-01475-2), and abortion rights have been rolled back. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
+The people sharing these videos have a deep distrust of men, and it has its reasons. Research into women's reproductive health is [underfunded](https://www.nature.com/articles/d41586-023-01475-2), and abortion rights have been rolled back. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
-In the New Age you [find the truth by looking inside yourself](https://pure.uva.nl/ws/files/227264014/HARAMBAM-CONSPIRITUALITY-2024.pdf), so nobody has to study anything. That anti-intellectualism is an easier sell now that [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies). LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so the whole thing has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
+Taking it back needs no study, because in the New Age you [find the truth by looking inside yourself](https://pure.uva.nl/ws/files/227264014/HARAMBAM-CONSPIRITUALITY-2024.pdf). That anti-intellectualism is an easier sell now that [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies). People now ask LLMs to "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so the whole thing has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
 <p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
@@ -59,7 +59,7 @@ In the New Age you [find the truth by looking inside yourself](https://pure.uva.
 
 The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-The idea behind VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
+The idea behind VoynichTok's theory has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
 A version of the idea has even passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
