@@ -8,6 +8,7 @@
  *   node scripts/send-newsletter.mjs <slug1> ... <slug4>       four-post email (slug1 featured)
  *   node scripts/send-newsletter.mjs <slug> --test you@email   send yourself a test instead
  *   node scripts/send-newsletter.mjs <slug> --preview out.html write filled HTML locally, no Resend
+ *   node scripts/send-newsletter.mjs <slug> --banner banner-christmas.jpg   another masthead from public/email/
  *
  * It reads the post frontmatter, fills templates/newsletter-email.html (or
  * newsletter-email-dual.html / -triple.html / -quad.html for two / three / four slugs), and creates the broadcast
@@ -33,7 +34,7 @@ if (existsSync(resolve(ROOT, '.env'))) {
 }
 
 const argv = process.argv.slice(2)
-const slugs = argv.filter((a, i) => !a.startsWith('--') && argv[i - 1] !== '--test' && argv[i - 1] !== '--preview')
+const slugs = argv.filter((a, i) => !a.startsWith('--') && !['--test', '--preview', '--banner'].includes(argv[i - 1]))
 const [slug, slug2, slug3, slug4] = slugs
 // --test <email> (or --test=<email>): send a single test email to that address using
 // onboarding@resend.dev — no audience or verified domain needed. Without it, a draft
@@ -45,6 +46,11 @@ const flagValue = (name) => {
 }
 const testEmail = flagValue('test')
 const previewPath = flagValue('preview')
+const bannerFile = flagValue('banner')
+if (bannerFile && !existsSync(resolve(ROOT, 'public/email', bannerFile))) {
+	console.error(`No masthead at public/email/${bannerFile}`)
+	process.exit(1)
+}
 if (!slug || slugs.length > 4) {
 	console.error('Usage: node scripts/send-newsletter.mjs <slug> [slug2] [slug3] [slug4] [--test you@email] [--preview out.html]')
 	process.exit(1)
@@ -202,6 +208,7 @@ const fill = {
 	}),
 }
 for (const [k, v] of Object.entries(fill)) html = html.split(k).join(v)
+if (bannerFile) html = html.split('/email/banner.jpg').join(`/email/${bannerFile}`)
 // strip the leading HTML comment block (the usage notes) so it isn't sent
 html = html.replace(/^<!--[\s\S]*?-->\s*/, '')
 
