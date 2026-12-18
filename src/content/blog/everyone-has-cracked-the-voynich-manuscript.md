@@ -21,9 +21,9 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video went viral, with 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
+However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
 
-I haven't decoded the manuscript, but a talk by the meteorologist Leif Denby on categorising mesoscale clouds inspired me to test one claim about its handwriting.
+I haven't decoded the manuscript, but a talk about clouds inspired me to test one claim about its handwriting.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
@@ -48,7 +48,7 @@ In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. There is anti-intellectualism tucked into that compliment. The linguists have to read the text to get any credit, while the viewers get full marks for looking at the pictures. That double standard is easier to miss if you already distrust experts, and [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies) since 2020. From there it's an echo chamber.
 
-With AI, everyone in that echo chamber has a private one as well. This is where I think they are particularly vulnerable to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms what was worked out from the pictures.
+With AI, everyone in that echo chamber has a private one as well. This is where I think they are vulnerable to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms what was worked out from the pictures.
 
 Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
@@ -85,7 +85,7 @@ The evidence for more than one writer goes back to 1976, when the cryptologist P
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
-To add to the mix, the Voynich researcher Torsten Timm thinks there was only one writer. In a 2026 paper he posted online, ["One Hand, Five Labels"](https://zenodo.org/records/19169450), he argues that Davis's first two scribes are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
+The Voynich researcher Torsten Timm thinks there was only one writer. In a 2026 paper he posted online, ["One Hand, Five Labels"](https://zenodo.org/records/19169450), he argues that Davis's first two scribes are Currier's A and B under different labels. All the differences in the handwriting, he says, are better explained by one person writing slowly where there was room and quickly where the page was cramped.
 
 ## From nephology to palaeography
 
@@ -103,7 +103,7 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink after cleaning, which left 6,386. Each was then fitted into the same square without changing its proportions, so that shape is compared and size isn't. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink after cleaning, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
