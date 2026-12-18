@@ -2,7 +2,7 @@
 title: 'Everyone Has Cracked the Voynich Manuscript'
 description: |
   Conspiritualists have put down Duolingo and picked up Voynichese.
-pubDate: 'Dec 16 2026 09:00'
+pubDate: 'Dec 18 2026 09:00'
 authors: ['lainey']
 track: 'discussion'
 tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
@@ -115,18 +115,18 @@ I had been hoping the scribes would sit far apart on the map of letters, and tha
 
 Still, a classifier can pick up tells that are too small to form clusters, so I trained one, a logistic regression, on all 768 numbers. It learned from most of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the rest. Scribes 4 and 5 left too few *k* to compare, so I took the first three in pairs.
 
-In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. To see what guessing looks like, I shuffled which scribe went with which sheet and ran it all again 200 times (a permutation test). The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
+In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3, where guessing would get 50%. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. I could have missed a small difference, since their B pages lie on only 18 sheets.\*
+I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, not far enough above 50% to rule out luck. I could have missed a small difference, since their B pages lie on only 18 sheets.\*
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>The bars are 95% intervals and the dashed line is where the shuffles averaged</figcaption>
+  <figcaption>The bars are 95% intervals and the dashed line is what guessing would get</figcaption>
 </figure>
 
 The one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
