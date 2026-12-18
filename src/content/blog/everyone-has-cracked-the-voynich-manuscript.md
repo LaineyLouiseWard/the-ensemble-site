@@ -96,14 +96,14 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, which would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, and that would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector on them, a Faster R-CNN, to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector on them, a Faster R-CNN, to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, leaving 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -124,7 +124,7 @@ Scribe 1's letters differ from the others on average, but not by enough to form 
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. Their B pages lie on only 18 sheets, so I could have missed a small difference.\*
+I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. I could have missed a small difference, since their B pages lie on only 18 sheets.\*
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
