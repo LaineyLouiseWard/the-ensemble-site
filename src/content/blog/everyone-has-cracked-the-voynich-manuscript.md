@@ -126,7 +126,7 @@ Scribe 1's *k* is different, a little narrower for its height in the picture bel
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier named the same scribe as Davis on the sheets left out, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
+  <figcaption>The bars are 95% intervals and the dashed line is where the shuffles averaged</figcaption>
 </figure>
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
