@@ -48,9 +48,9 @@ Behind the videos is a community with a deep distrust of men, and it has its rea
 
 The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. There is anti-intellectualism tucked into that compliment, and the New Age half does the heavy lifting. Its truths [come from within](https://pure.uva.nl/ws/files/227264014/HARAMBAM-CONSPIRITUALITY-2024.pdf), so the story of what men hid needs no evidence or linguists. That's easier to accept if you already distrust experts, and [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies) since 2020. From there it's an echo chamber.
 
-With AI it compounds, like an anti-intellectual epidemic. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms it.
+Now everyone in it has an LLM to help them "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*). If you mention the period tracker in your prompt, you might get a translation to match, and it looks like independent evidence.
 
-Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
+That makes it harder to pick out the people with something real to add. Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
 <p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
