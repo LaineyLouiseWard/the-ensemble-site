@@ -18,9 +18,19 @@
  * Reduced motion: drift stopped, zoom preserved.
  */
 
+import { existsSync } from 'node:fs'
+import { CHRISTMAS_HERO } from '../consts'
+
 type Avatar = { id: string; avatar: string; name: string }
 type Props = { avatars?: Avatar[] }
-const { avatars = [] } = Astro.props
+const { avatars: plainAvatars = [] } = Astro.props
+
+// Christmas: snowy land layers, and a hatted copy of each character that has one
+const LAND = CHRISTMAS_HERO ? '/parallax/christmas' : '/parallax'
+const avatars = plainAvatars.map((a) => {
+	const hatted = CHRISTMAS_HERO && existsSync(`public/avatars/christmas/${a.id}.png`)
+	return { ...a, hatted, avatar: hatted ? `/avatars/christmas/${a.id}.png` : a.avatar }
+})
 
 // Per-author bottom offset (% from bottom) to place each avatar on the grass.
 // Hafssa is higher so her full body is visible above the grass line.
@@ -115,6 +125,20 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 	<!-- Top-edge gradient for nav blending -->
 	<div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-black/30 to-transparent" style="z-index: 7;"></div>
 
+	{CHRISTMAS_HERO && (
+		<>
+			{/* Santa crosses the sky behind the clouds and the title */}
+			<div class="hero-santa-flight absolute inset-x-0" style="z-index: 8; pointer-events: none;">
+				<div class="hero-santa"></div>
+			</div>
+			{/* Falling snow: above the clouds (z-50), below the title (z-52) */}
+			<div class="parallax-scene absolute inset-0" style="z-index: 51; pointer-events: none;">
+				<div class="hero-snow hero-snow-far"></div>
+				<div class="hero-snow hero-snow-near"></div>
+			</div>
+		</>
+	)}
+
 	<!-- Content slot — z-index: 52, above the clouds (z-50) and below the
 	     trees and grass (z-55), so trees drift in front of the title; clicks pass
 	     through to the avatars. Absolute so the hero's height comes from
@@ -145,7 +169,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			data-drift-dur="130"
 			data-drift-dir="-1"
 			data-drift-x="0"
-			style="background: url('/parallax/3.png') repeat-x center calc(100% + 65px) / auto 120%;"
+			style={`background: url('${LAND}/3.png') repeat-x center calc(100% + 65px) / auto 120%;`}
 		></div>
 
 		<div
@@ -155,7 +179,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			data-drift-dur="60"
 			data-drift-dir="-1"
 			data-drift-x="-220"
-			style="background: url('/parallax/4.png') repeat-x -220px calc(100% + 30px) / auto 120%;"
+			style={`background: url('${LAND}/4.png') repeat-x -220px calc(100% + 30px) / auto 120%;`}
 		></div>
 
 		{/* Avatars — on top of the foreground grass (layer 4), drifting at the same rate.
@@ -180,7 +204,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 							<img
 								src={a.avatar}
 								alt={a.name}
-								class="h-10 sm:h-12 w-auto pixel-hop"
+								class:list={[a.hatted ? 'hero-hatted' : 'h-10 sm:h-12', 'w-auto pixel-hop']}
 								style="image-rendering: pixelated;"
 							/>
 						</a>
@@ -256,8 +280,89 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			0 0 8px 2px rgba(255, 230, 140, 0.6);
 	}
 
+	/* Christmas — hatted characters: the picture is 30% taller (the hat), so the body keeps its size */
+	.hero-hatted {
+		height: calc(2.5rem * 1.3);
+	}
+	@media (min-width: 640px) {
+		.hero-hatted {
+			height: calc(3rem * 1.3);
+		}
+	}
+
+	/* Christmas — falling snow. Each strip is two tiles tall (a tile is 120% of the hero, like the
+	   other layers) and slides down by exactly one tile, so the loop has no seam. */
+	.hero-snow {
+		position: absolute;
+		left: 0;
+		right: 0;
+		top: -120%;
+		height: 240%;
+		background-repeat: repeat;
+		background-size: auto 50%;
+		image-rendering: pixelated;
+		animation: hero-snowfall linear infinite;
+	}
+	.hero-snow-far {
+		background-image: url('/parallax/christmas/snow-far.png');
+		animation-duration: 34s;
+	}
+	.hero-snow-near {
+		background-image: url('/parallax/christmas/snow-near.png');
+		animation-duration: 21s;
+	}
+	@keyframes hero-snowfall {
+		to {
+			transform: translateY(50%);
+		}
+	}
+
+	/* Christmas — Santa: 4 gallop frames of 80×20, shown at twice the size */
+	.hero-santa-flight {
+		top: 76px; /* below the menu bar, above the title */
+		height: 40px;
+		animation: hero-santa-bob 3.2s ease-in-out infinite alternate;
+	}
+	.hero-santa {
+		position: absolute;
+		left: 0;
+		width: 160px;
+		height: 40px;
+		background: url('/parallax/christmas/santa.png') 0 0 / 640px 40px no-repeat;
+		image-rendering: pixelated;
+		animation:
+			hero-santa-gallop 0.6s steps(4) infinite,
+			hero-santa-cross 48s linear infinite;
+	}
+	@keyframes hero-santa-gallop {
+		to {
+			background-position-x: -640px;
+		}
+	}
+	@keyframes hero-santa-cross {
+		from {
+			transform: translateX(-180px);
+		}
+		to {
+			transform: translateX(100vw);
+		}
+	}
+	@keyframes hero-santa-bob {
+		to {
+			transform: translateY(8px);
+		}
+	}
+
 	/* Reduced motion: JS skips drift + scroll; keep zoom */
 	@media (prefers-reduced-motion: reduce) {
+		.hero-snow,
+		.hero-santa-flight {
+			animation: none;
+		}
+		.hero-santa {
+			animation: none;
+			left: 58%;
+		}
 		.parallax-layer {
 			will-change: auto;
 		}
