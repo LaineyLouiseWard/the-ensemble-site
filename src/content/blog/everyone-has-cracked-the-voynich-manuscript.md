@@ -16,7 +16,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
     <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="width:100%;height:auto;margin:0;" />
     <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/shrek-book.jpg" alt="The storybook from the opening of Shrek, open at an illuminated page that reads once upon a time there was a lovely princess" style="width:100%;height:auto;margin:0;" />
   </div>
-  <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book, not to be confused with the storybook that opens <em>Shrek</em> (2001)</figcaption>
+  <figcaption>Two illuminated manuscripts, page 78r of the Voynich from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> (left) and the storybook from <em>Shrek</em> (right)</figcaption>
 </figure>
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
