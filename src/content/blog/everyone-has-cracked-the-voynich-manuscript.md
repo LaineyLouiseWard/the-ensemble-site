@@ -94,7 +94,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-My way in was a talk at UCD by Leif Denby, who studies clouds at the Danish Met. Institute, which makes him a nephologist. It was about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, and that would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
+My way in was a talk at UCD by Leif Denby, who studies clouds at the Danish Meteorological Institute, which makes him a nephologist. It was about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, and that would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -135,4 +135,4 @@ The one difference I found follows Currier's A and B, so it fits Davis's separat
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed and the Voynichese Project's outlines of the words on each page. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed. For the rest I leaned on the people already in the ring. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
