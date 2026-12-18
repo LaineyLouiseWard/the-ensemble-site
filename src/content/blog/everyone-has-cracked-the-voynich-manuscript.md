@@ -39,14 +39,16 @@ Within days WitchTok (the witchy corner of TikTok) was full of creators adding p
 
 VoynichTok fits in a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
+Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
+
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
-The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. There is anti-intellectualism tucked into that compliment. The linguists have to read the text to get any credit, while the viewers get full marks for looking at the pictures. That double standard is easier to miss if you already distrust experts, and [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies) since 2020. From there it's an echo chamber.
+The video hands the credit to "the women of TikTok", so you can open the app having never heard of this book and find yourself on the team that beat 125 years of linguists. There is anti-intellectualism tucked into that compliment. It's easier to miss if you already distrust experts, and [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies) since 2020. From there it's an echo chamber.
 
-With AI, everyone in that echo chamber has a private one as well. This is where I think they are vulnerable to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms what was worked out from the pictures.
+With AI, everyone in that echo chamber has a private one as well. This is where I think they are vulnerable to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms it.
 
 Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
@@ -65,7 +67,7 @@ The idea behind VoynichTok's theory isn't new either, and it has infamously come
 
 A version of the idea has even passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
-Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it turns anger at men against the women who did the work.
+To me, the videos turn anger at men against the women who did the work.
 
 ## How many scribes?
 
