@@ -291,6 +291,9 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 	}
 
 	/* Christmas — a flat shadow under each character, so they stand on the snow instead of floating over it */
+	.hero-xmas .hero-avatar {
+		isolation: isolate; /* keeps the shadow behind its own character and in front of the ground */
+	}
 	.hero-xmas .hero-avatar::after {
 		content: '';
 		position: absolute;
