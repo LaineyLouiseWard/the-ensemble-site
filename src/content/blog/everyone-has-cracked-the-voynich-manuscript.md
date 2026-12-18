@@ -96,14 +96,14 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, which would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white, and I left out the tenth with the least ink, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector on them, a Faster R-CNN, to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -113,9 +113,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
   <figcaption>Every <em>k</em> I kept, placed on its first two principal components. Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters were left out of the comparisons</figcaption>
 </figure>
 
-If scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
+If scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled which scribe went with which sheet and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
 
-First I compared Scribe 1, whose pages are A, with Scribes 2 and 3, whose pages are almost all B. Scribe 1's *k* is a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3, where the shuffles averaged 50% and none got that high. But it may only be telling A from B. The second comparison keeps to B pages, Scribe 2 against Scribe 3, and there it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
+Scribe 1's pages are A, and those of Scribes 2 and 3 are almost all B. First I compared Scribe 1 with each of the other two, and the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. The shuffles averaged 50% and none got that high. Scribe 1's *k* is a little narrower for its height in the picture below, but that may only be the difference between A and B. The second comparison keeps to B pages, Scribe 2 against Scribe 3, and there it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference between those two, though their B pages lie on only 18 sheets, so a small one could have been missed.\*
 
 <p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
 
@@ -131,7 +131,7 @@ First I compared Scribe 1, whose pages are A, with Scribes 2 and 3, whose pages 
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could compare, the one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
+The one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
 
 ## The great equaliser
 
