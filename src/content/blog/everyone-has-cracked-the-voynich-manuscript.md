@@ -103,7 +103,7 @@ Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephol
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink. The code is on <a href="https://github.com/LaineyLouiseWard/voynich-glyph-embeddings">GitHub</a></figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white. I left out the tenth with the least ink after cleaning, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a Faster R-CNN detector on them to find more. Each one was cleaned to black ink on white, and I left out the tenth with the least ink, which left 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
@@ -113,9 +113,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
   <figcaption>Every <em>k</em> I kept, placed on its first two principal components. Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters had too little ink after cleaning and were left out of the comparisons</figcaption>
 </figure>
 
-To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
+To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. For Scribe 1 against Scribe 2 the classifier named the same scribe as Davis 77% of the time, and against Scribe 3, 72%. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, so the classifier may only be telling A from B. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% of the time for Scribe 1 against Scribe 2 and 72% against Scribe 3, where the shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, so the classifier may only be telling A from B. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
 
 <p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
 
