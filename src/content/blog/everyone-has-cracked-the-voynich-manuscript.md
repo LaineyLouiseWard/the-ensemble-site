@@ -21,7 +21,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. But they say more about the people sharing them than about the book.
+On 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. But they say more about the people sharing them than about the book.
 
 I haven't decoded the manuscript, but a talk about clouds inspired me to look into one claim about its handwriting.
 
@@ -39,14 +39,14 @@ Within days WitchTok (the witchy corner of TikTok) was full of creators adding p
 
 VoynichTok fits in a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
-The people sharing these videos have a deep distrust of men, and it has its reasons. Research into women's reproductive health is [underfunded](https://www.nature.com/articles/d41586-023-01475-2), and abortion rights have been rolled back. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
+The videos have a deep distrust of men, and it has its reasons. Research into women's reproductive health is [underfunded](https://www.nature.com/articles/d41586-023-01475-2), and abortion rights have been rolled back. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
-Taking it back needs no study, because the New Age says you [find the truth by looking inside yourself](https://pure.uva.nl/ws/files/227264014/HARAMBAM-CONSPIRITUALITY-2024.pdf). That anti-intellectualism is an easier sell now that [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies). People now ask LLMs to "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so VoynichTok has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
+Taking it back needs no study, because the New Age says you [find the truth by looking inside yourself](https://pure.uva.nl/ws/files/227264014/HARAMBAM-CONSPIRITUALITY-2024.pdf). That anti-intellectualism is an easier sell now that [trust in scientists has fallen worldwide](https://wellcome.org/insights/articles/wellcome-global-monitor-2026-trust-science-has-declined-worldwide-picture-varies). People have started asking LLMs to "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so VoynichTok has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
 
 <p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
@@ -57,13 +57,13 @@ Taking it back needs no study, because the New Age says you [find the truth by l
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
+The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-The idea behind VoynichTok's theory has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
+VoynichTok's idea has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
-A version of the idea has even passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
+A narrower version of the idea has passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
-To me, the videos turn anger at men against the women who did the work.
+To me, the videos' anger at men lands on the women who did the work.
 
 ## How many scribes?
 
