@@ -25,7 +25,7 @@ On 20 September 2026 a TikTok creator announced that the book had been *decoded*
 
 I haven't decoded the manuscript, but a talk about clouds inspired me to look into one claim about its handwriting.
 
-<p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944! Didn't realise .txt went back that far.</p>
+<p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944, still in their original .txt format.</p>
 
 ## Everyone has cracked it
 
