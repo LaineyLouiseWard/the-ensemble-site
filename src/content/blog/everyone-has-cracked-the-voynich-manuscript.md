@@ -113,7 +113,7 @@ I had been hoping the scribes would sit far apart on the map of letters, and tha
 
 Still, if scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from most of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the rest. Scribes 4 and 5 left too few *k* to compare.
 
-In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. I then shuffled which scribe went with which sheet 200 times (a permutation test), and it averaged 50% and never got that high. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
+In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. I then shuffled which scribe went with which sheet 200 times (a permutation test), leaving it nothing to learn, and it averaged 50% and never got that high. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
