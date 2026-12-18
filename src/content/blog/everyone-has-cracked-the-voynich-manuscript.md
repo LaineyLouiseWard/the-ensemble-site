@@ -110,7 +110,7 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a dete
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Each <em>k</em> placed on its first two principal components, coloured by the scribe Davis gives its page or by Currier's A and B</figcaption>
+  <figcaption>Every dot is a <em>k</em>, coloured by the scribe Davis says wrote its page or by Currier's A and B</figcaption>
 </figure>
 
 If scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled which scribe went with which sheet and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
