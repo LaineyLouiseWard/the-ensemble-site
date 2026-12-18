@@ -29,7 +29,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 ## Everyone has cracked it
 
-In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Its creator says linguists spent 125 years getting nowhere and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". Her reading comes from the pictures, and the text is left alone.
+In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Its creator says male historians were looking at it the wrong way, so linguists spent 125 years getting nowhere. Patriarchal religions, she adds, "destroyed this knowledge".
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
