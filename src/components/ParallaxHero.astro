@@ -131,8 +131,8 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			<div class="hero-santa-flight absolute inset-x-0" style="z-index: 8; pointer-events: none;">
 				<div class="hero-santa"></div>
 			</div>
-			{/* Falling snow: above the clouds (z-50), below the title (z-52) */}
-			<div class="parallax-scene absolute inset-0" style="z-index: 51; pointer-events: none;">
+			{/* Falling snow: in front of everything, the ground and characters included; clicks pass through */}
+			<div class="parallax-scene absolute inset-0" style="z-index: 57; pointer-events: none;">
 				<div class="hero-snow hero-snow-far"></div>
 				<div class="hero-snow hero-snow-near"></div>
 			</div>
@@ -188,7 +188,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 		     avatar only appears once on screen at any given time. */}
 		{avatars.length > 0 && (
 			<div
-				class="hero-avatars absolute bottom-0 left-0 h-full"
+				class:list={['hero-avatars absolute bottom-0 left-0 h-full', { 'hero-xmas': CHRISTMAS_HERO }]}
 				data-drift-dur="60"
 				data-drift-dir="-1"
 				data-spread={SPREAD}
@@ -288,6 +288,18 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 		.hero-hatted {
 			height: calc(3rem * 1.3);
 		}
+	}
+
+	/* Christmas — a flat shadow under each character, so they stand on the snow instead of floating over it */
+	.hero-xmas .hero-avatar::after {
+		content: '';
+		position: absolute;
+		left: 16%;
+		right: 10%;
+		bottom: 0;
+		height: 3px;
+		background: #a3c0cf;
+		z-index: -1;
 	}
 
 	/* Christmas — falling snow. Each strip is two tiles tall (a tile is 120% of the hero, like the

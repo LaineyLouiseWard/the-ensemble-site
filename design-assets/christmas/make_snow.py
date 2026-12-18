@@ -18,8 +18,8 @@ GROUND4 = {
     '#1e8e60': '#bfd4de', '#0e7c4d': '#bfd4de', '#1ca672': '#d6e3e9', '#0b8748': '#bfd4de',
 }
 GRASS_TOP = {'#51ad62', '#45a460'}          # the two shades the top edge of the grass is drawn in
-# far land -> paler, bluer snow so the distance still reads; its tree line stays
-LAND3 = {'#1ca672': '#dde8ed', '#6cb184': '#c6d9e3', '#ccd278': '#eef3f4', '#99c07f': '#d2e1e8', '#8cbc80': '#d2e1e8', '#61a96e': '#c6d9e3'}
+# far land -> slightly bluer snow that brightens toward the viewer, so it meets the foreground without a step; its tree line stays
+LAND3 = {'#1ca672': '#e6eef1', '#6cb184': '#d5e2e9', '#ccd278': '#eef3f4', '#99c07f': '#d2e1e8', '#8cbc80': '#d2e1e8', '#61a96e': '#c6d9e3'}
 
 
 # snowman, drawn at the layer's own pixel size and lit from the upper left like the trees
@@ -92,8 +92,8 @@ def layer3():
             c = px[x, y]
             if c[3] and hexof(c) in LAND3:
                 px[x, y] = h(LAND3[hexof(c)]) + (c[3],)
-    stamp(px, SNOWMAN, 400, 234)     # a little behind the line the characters walk along
-    stamp(px, CABIN, 118, 232)       # further back, by the tree line
+    stamp(px, SNOWMAN, 400, 243)     # a little behind the line the characters walk along
+    stamp(px, CABIN, 118, 238)       # further back, out on the snow in front of the tree line
     im.save(f'{OUT}/3.png')
 
 
