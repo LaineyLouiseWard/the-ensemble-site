@@ -31,6 +31,16 @@ const LAND = CHRISTMAS_HERO ? '/parallax/christmas' : '/parallax'
 // inside it (3.8% of the hero higher) with snow under their feet.
 const GROUND_LIFT = CHRISTMAS_HERO ? 30 : 0
 const AVATAR_LIFT = CHRISTMAS_HERO ? 3.8 : 0
+// Clickable scenery on the far snow. x, y, w, h are in the pixels of the 576×324 land layer (3.png),
+// so each piece sits and drifts exactly as if it were painted on that layer.
+const SCENERY = CHRISTMAS_HERO
+	? [
+			{ href: '/authors/', label: 'The Ensemble', src: '/parallax/christmas/cabin.png', x: 106, y: 225, h: 14 },
+			{ href: '/about/', label: 'About', src: '/parallax/christmas/snowman.png', x: 393, y: 222, h: 22 },
+		]
+	: []
+const SCENERY_TILES = [-3, -2, -1, 0, 1, 2, 3] // the land layer repeats, so the scenery does too
+const pct = (n: number) => (n * 100).toFixed(3)
 const avatars = plainAvatars.map((a) => {
 	const hatted = CHRISTMAS_HERO && existsSync(`public/avatars/christmas/${a.id}.png`)
 	return { ...a, hatted, avatar: hatted ? `/avatars/christmas/${a.id}.png` : a.avatar }
@@ -176,6 +186,27 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			style={`background: url('${LAND}/3.png') repeat-x center calc(100% + ${65 - GROUND_LIFT}px) / auto 120%;`}
 		></div>
 
+		{/* Scenery links: laid out here for the land layer's resting position (centred); the script
+		     moves the strip with the layer. A land pixel is 1.2/324 of the hero's height (cqh). */}
+		{SCENERY.length > 0 && (
+			<div class="hero-scenery absolute inset-0">
+				{SCENERY_TILES.map((k) =>
+					SCENERY.map((s) => (
+						<a
+							href={s.href}
+							aria-label={s.label}
+							title={s.label}
+							tabindex={k === 0 ? 0 : -1}
+							class="absolute"
+							style={`left: calc(50% + ${pct(((s.x - 288 + 576 * k) * 1.2) / 324)}cqh); top: calc(${pct(-0.2 + (1.2 * s.y) / 324)}% + ${65 - GROUND_LIFT}px); height: ${pct((s.h * 1.2) / 324)}%; pointer-events: auto;`}
+						>
+							<img src={s.src} alt="" class="h-full w-auto max-w-none pixel-hop" style="image-rendering: pixelated;" />
+						</a>
+					))
+				)}
+			</div>
+		)}
+
 		<div
 			class="parallax-layer absolute inset-0"
 			data-layer="4"
@@ -292,6 +323,11 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 		.hero-hatted {
 			height: calc(3rem * 1.3);
 		}
+	}
+
+	/* Christmas — scenery links measure themselves against the hero's height (cqh units) */
+	.hero-scenery {
+		container-type: size;
 	}
 
 	/* Christmas — a flat shadow under each character, so they stand on the snow instead of floating over it */
@@ -423,6 +459,8 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 		const layers = hero.querySelectorAll<HTMLElement>('.parallax-layer[data-speed]')
 		const driftLayers = hero.querySelectorAll<HTMLElement>('.parallax-layer[data-drift-dur]')
 		const avatarContainer = hero.querySelector<HTMLElement>('.hero-avatars')
+		const scenery = hero.querySelector<HTMLElement>('.hero-scenery')
+		const land = hero.querySelector<HTMLElement>('.parallax-layer[data-layer="3"]')
 
 		// Native tile aspect ratio (576×324), scaled 120% via background-size
 		const BG_SCALE = 1.2
@@ -463,6 +501,18 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			// Drift avatars with layer 4 (foreground). Container = SPREAD×2 tile
 			// widths (two identical groups). Wraps every SPREAD tiles so the
 			// second group seamlessly replaces the first.
+			// Scenery links ride on the land layer (3): same drift, same scroll offset. The strip is laid
+			// out for the layer's centred resting place, so shift it from there to where the layer is now.
+			if (scenery && land) {
+				const dur = parseFloat(land.dataset.driftDur!)
+				const dir = parseFloat(land.dataset.driftDir!)
+				const landX = parseFloat(land.dataset.driftX!) + ((elapsed / dur) % 1) * tileWidth * dir
+				const shift = landX - (hero!.offsetWidth - tileWidth) / 2
+				const wrapped = (((shift % tileWidth) + tileWidth) % tileWidth) - tileWidth
+				const y = scrollOffset * parseFloat(land.dataset.speed || '0') * heroHeight
+				scenery.style.transform = `translate3d(${wrapped}px, ${y}px, 0)`
+			}
+
 			if (avatarContainer) {
 				const dur = parseFloat(avatarContainer.dataset.driftDur!)
 				const dir = parseFloat(avatarContainer.dataset.driftDir!)
