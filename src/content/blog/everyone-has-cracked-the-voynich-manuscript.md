@@ -9,7 +9,7 @@ tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
 coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 ---
 
-The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script dubbed Voynichese, found in no other book.
+The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script found in no other book.
 
 <figure>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;align-items:start;max-width:min(100%,640px);margin-inline:auto;">
@@ -19,7 +19,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
   <figcaption>Page 78r from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> of the book, not to be confused with the storybook that opens <em>Shrek</em> (2001)</figcaption>
 </figure>
 
-People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its language and purpose still unknown.
+People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
 
