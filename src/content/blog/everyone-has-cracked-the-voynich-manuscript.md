@@ -96,7 +96,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. One person can write in more than one style, but whether the book holds five distinct styles or one still matters for the hoax question.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. One person can write in more than one style, but a hoax in five distinct styles would have taken more doing than a hoax in one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -115,7 +115,7 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
 
 To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
+Scribe 1's *k* is different, a little narrower for its height in the picture below. For Scribe 1 against Scribe 2 the classifier named the same scribe as Davis 77% of the time, and against Scribe 3, 72%. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, so the classifier may only be telling A from B. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
 
 <p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
 
@@ -131,7 +131,7 @@ Scribe 1's *k* is different, a little narrower for its height in the picture bel
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could compare, the letters fit the two kinds of handwriting Currier saw in 1976, and I found no division beyond that.
+Among the three of Davis's scribes I could compare, the one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
 
 ## The great equaliser
 
