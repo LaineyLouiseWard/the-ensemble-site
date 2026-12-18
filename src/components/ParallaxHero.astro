@@ -376,7 +376,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 		}
 		.hero-santa {
 			animation: none;
-			left: 58%;
+			left: min(58%, calc(100% - 168px)); /* stays inside the hero on narrow phones */
 		}
 		.parallax-layer {
 			will-change: auto;
