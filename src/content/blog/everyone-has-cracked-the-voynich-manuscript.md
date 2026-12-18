@@ -29,7 +29,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 ## Everyone has cracked it
 
-In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Linguists spent 125 years getting nowhere, its creator says, and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". Her reading comes from the pictures, and the text is left alone.
+In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the book is "a women's script" and a period tracker that follows the moon. Its creator says linguists spent 125 years getting nowhere and male historians were looking at it the wrong way. Patriarchal religions, she adds, "destroyed this knowledge". Her reading comes from the pictures, and the text is left alone.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
@@ -39,7 +39,7 @@ Within days WitchTok (the witchy corner of TikTok) was full of creators adding p
 
 <p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
-In 2011 the researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) *conspirituality* for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. VoynichTok fits in that little wedge.
+*Conspirituality* is the word the researchers Charlotte Ward and David Voas [coined in 2011](https://repository.essex.ac.uk/7980/) for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. VoynichTok fits in that little wedge.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
@@ -59,13 +59,13 @@ Voynich researchers now get so many theories from people and "their AIs" that th
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos assume the experts were men, when women have been at the forefront of this work. In 1978 the cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
+The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Where are D'Imperio and Bowern supposed to fit in all this? Being women apparently qualifies them to read it, and being experts disqualifies them.
 
 The idea behind VoynichTok's theory isn't new either, and it has infamously come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
-A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. A physician of the time, they note, wanted recipes for contraception and abortion written in "secret letters".
+A version of the idea has even passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
-Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it is anger at men being used to override the foundational work done by women.
+Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it turns anger at men against the women who did the work.
 
 ## How many scribes?
 
@@ -76,7 +76,7 @@ Davis is one of those women, and her best-known claim is about who wrote the man
   <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
 </figure>
 
-The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). In 2004 Gordon Rugg, a computing lecturer at Keele University, showed that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
+The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). Gordon Rugg, a computing lecturer at Keele University, showed in 2004 that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
 
 The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
@@ -113,21 +113,23 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a dete
   <figcaption>Every dot is a <em>k</em>, coloured by the scribe Davis says wrote its page or by Currier's A and B</figcaption>
 </figure>
 
-If scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled which scribe went with which sheet and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
+I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other.
 
-First I compared Scribe 1 with each of the other two, and the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. The shuffles averaged 50% and none got that high. Scribe 1's *k* is a little narrower for its height in the picture below, but Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B. The second comparison keeps to B pages, Scribe 2 against Scribe 3, and there it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference between those two, though their B pages lie on only 18 sheets, so a small one could have been missed.\*
+Still, if scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled which scribe went with which sheet and ran it all again 200 times, a permutation test that shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
+
+Scribe 1's letters differ from the others on average, but not by enough to form a group of their own. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. The shuffles averaged 50% and none got that high. In the picture below, Scribe 1's *k* is a little narrower for its height. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
+Between Scribes 2 and 3 I found no reliable difference. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. Their B pages lie on only 18 sheets, so a small difference could have been missed.\*
+
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
   <figcaption>The bars are 95% intervals and the dashed line is where the shuffles averaged</figcaption>
 </figure>
-
-I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
 The one difference I found follows Currier's A and B, so it fits Davis's separate scribes and Timm's one writer alike.
 
@@ -135,4 +137,4 @@ The one difference I found follows Currier's A and B, so it fits Davis's separat
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed and the Voynichese Project's outlines of the words on each page. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
