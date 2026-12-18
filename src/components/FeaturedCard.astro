@@ -27,7 +27,7 @@ const trackLabel = TRACKS.find((t) => t.slug === post.data.track)?.label
 
 <a
 	href={`/blog/${post.slug}/`}
-	class="grid grid-cols-1 group relative overflow-hidden rounded-xl"
+	class="@container grid grid-cols-1 group relative overflow-hidden rounded-xl"
 >
 	{
 		blogImages[coverImagePath] ? (
@@ -47,7 +47,8 @@ const trackLabel = TRACKS.find((t) => t.slug === post.data.track)?.label
 	{
 		post.data.description && (
 			<div class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-8">
-				<p class="text-white text-[20px] sm:text-[24px] font-sans leading-relaxed text-center">
+				{/* grows with the card (3.2% of its width), so it stays readable on wide screens */}
+				<p class="text-white text-[clamp(20px,3.2cqw,36px)] sm:text-[clamp(24px,3.2cqw,36px)] font-sans leading-relaxed text-center">
 					{post.data.description.trim()}
 				</p>
 			</div>
