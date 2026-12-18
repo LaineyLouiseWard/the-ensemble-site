@@ -133,4 +133,4 @@ The one difference I found follows Currier's A and B, so it fits Davis's separat
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed. For the rest I leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who thinks there was only one writer. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed. For the rest I leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who thinks there was only one writer. But AI is a great equaliser of slop too, so whether my work belongs in the Slop Bucket, I'll leave to you.
