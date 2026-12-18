@@ -1,20 +1,20 @@
 ---
-title: 'Everyone Has Cracked the Voynich Manuscript'
+title: "The Voynich Manuscript (TikTok's Version)"
 description: |
   Conspiritualists have put down Duolingo and picked up Voynichese.
 pubDate: 'Dec 18 2026 09:00'
 authors: ['lainey']
 track: 'discussion'
 tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
-coverCaption: 'The Voynich Manuscript, as solved on TikTok'
+coverCaption: 'Stills from three of the TikTok videos'
 ---
 
 The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script found in no other book.
 
 <figure>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;align-items:start;max-width:min(100%,640px);margin-inline:auto;">
-    <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="width:100%;height:auto;margin:0;" />
-    <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/shrek-book.jpg" alt="The storybook from the opening of Shrek, open at an illuminated page that reads once upon a time there was a lovely princess" style="width:100%;height:auto;margin:0;" />
+    <img src="/images/blog/the-voynich-manuscript-tiktoks-version/folio-78r.jpg" alt="A page of the Voynich Manuscript with drawings of women bathing in green pools joined by pipes" style="width:100%;height:auto;margin:0;" />
+    <img src="/images/blog/the-voynich-manuscript-tiktoks-version/shrek-book.jpg" alt="The storybook from the opening of Shrek, open at an illuminated page that reads once upon a time there was a lovely princess" style="width:100%;height:auto;margin:0;" />
   </div>
   <figcaption>Two illuminated manuscripts, page 78r of the Voynich from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> (left) and the storybook from <em>Shrek</em> (right)</figcaption>
 </figure>
@@ -32,7 +32,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 [The video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) calls the book "a women's script" and a period tracker that follows the moon. Its creator says male historians were looking at it the wrong way, so linguists spent 125 years getting nowhere. Patriarchal religions, she adds, "destroyed this knowledge".
 
 <figure class="figure-right">
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
 </figure>
 
 Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see if what grew matched the plants drawn in the book.
@@ -42,7 +42,7 @@ The idea is that men hid women's knowledge and women are now taking it back. I t
 The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
 <figure class="figure-right">
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ Then people started asking LLMs to "decode" the book. LLMs are prone to [*sycoph
 ## Women behind the work
 
 <figure class="figure-right">
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/dimperio-1978.jpg" alt="Title page of The Voynich Manuscript: An Elegant Enigma by M. E. D'Imperio" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/dimperio-1978.jpg" alt="Title page of The Voynich Manuscript: An Elegant Enigma by M. E. D'Imperio" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
@@ -70,7 +70,7 @@ To me, the videos turn distrust of men against the women who did the work.
 Davis is one of those women, and her best-known claim is about how many people wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
 <figure class="figure-right">
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/rugg-grille.png" alt="A blue card with three holes cut in it, lying on a handwritten table of Voynich syllables" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/rugg-grille.png" alt="A blue card with three holes cut in it, lying on a handwritten table of Voynich syllables" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
   <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ The number of scribes matters because the book may be unreadable on purpose. One
 The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/book-a-b.jpg" alt="The spine of the 3D book with sheets coloured blue for Currier A and orange for Currier B" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/book-a-b.jpg" alt="The spine of the 3D book with sheets coloured blue for Currier A and orange for Currier B" />
   <figcaption>The book's sheets in the <a href="https://voynichviewer.com/">Voynich Viewer</a>, blue for Currier's A pages and orange for his B pages</figcaption>
 </figure>
 
@@ -90,14 +90,14 @@ The Voynich researcher Torsten Timm thinks there was only one writer. In a 2026 
 For a century this book has been one long argument between palaeographers, cryptographers, linguists and statisticians. I wanted to step into the ring as a meteorologist.
 
 <figure class="figure-right">
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/denby-clouds.png" alt="A grid of satellite images of clouds over the ocean in four columns, each column a different kind of cloud pattern" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/denby-clouds.png" alt="A grid of satellite images of clouds over the ocean in four columns, each column a different kind of cloud pattern" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
 My way in was a talk at UCD by Leif Denby, who studies clouds at the Danish Meteorological Institute, which makes him a nephologist. It was about categorising mesoscale cloud patterns in satellite images without deciding in advance how many categories there are. A neural network turns each image into an embedding (a vector of numbers). Similar images land close together, and the clusters they form are the categories. By the same logic, if Davis's scribes each wrote *k* in their own style, their letters should form distinct clusters too, and that would add weight to her five. One person can write in more than one style, but several scribes sharing one book suggests people working in earnest, which makes a hoax less likely.
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
@@ -118,14 +118,14 @@ Still, a classifier can pick up tells that are too small to form clusters, so I 
 In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3, where chance is 50%. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
 I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, not far enough above 50% to rule out chance. I could have missed a small difference, since their B pages lie on only 18 sheets.\*
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
+  <img src="/images/blog/the-voynich-manuscript-tiktoks-version/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
   <figcaption>The bars are 95% intervals, from repeating each comparison on a random draw of the sheets. The dashed line is chance</figcaption>
 </figure>
 
