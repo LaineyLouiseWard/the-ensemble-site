@@ -124,7 +124,7 @@ Scribe 1's letters differ from the others on average, but not by enough to form 
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-Between Scribes 2 and 3 I found no reliable difference. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. Their B pages lie on only 18 sheets, so a small difference could have been missed.\*
+I found no reliable difference between Scribes 2 and 3. That comparison keeps to B pages, and there the classifier managed 57%, which 10 of the 200 shuffles matched or beat. Their B pages lie on only 18 sheets, so I could have missed a small difference.\*
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
