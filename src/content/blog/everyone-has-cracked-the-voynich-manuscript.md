@@ -72,7 +72,7 @@ Davis is one of those women, and her best-known claim is about how many people w
   <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
 </figure>
 
-The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax. Gordon Rugg, a computing lecturer at Keele University, showed in 2004 that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
+The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax. Gordon Rugg, a computing lecturer at Keele University, showed in 2004 that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. If the book is a hoax, Yale holds the earliest known example of Voynich slop.
 
 The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
