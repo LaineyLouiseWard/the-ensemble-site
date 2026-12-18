@@ -27,7 +27,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944, still in their original .txt format.</p>
 
-## Everyone has cracked it
+## VoynichTok
 
 [The video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) calls the book "a women's script" and a period tracker that follows the moon. Its creator says male historians were looking at it the wrong way, so linguists spent 125 years getting nowhere. Patriarchal religions, she adds, "destroyed this knowledge".
 
@@ -37,7 +37,9 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see if what grew matched the plants drawn in the book.
 
-I think it all starts with a distrust of men, fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. That distrust makes it easy to fall into a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. In VoynichTok's version, men hid women's knowledge and women are now taking it back.
+The idea is that men hid women's knowledge and women are now taking it back. I think it all starts with a distrust of men, fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. That distrust makes it easy to fall into a little wedge of culture called *conspirituality*.
+
+The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
@@ -61,7 +63,7 @@ In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazin
 
 A narrower claim has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
-To me, the videos' distrust of men lands on the women who did the work.
+To me, the videos turn distrust of men against the women who did the work.
 
 ## How many scribes?
 
@@ -111,9 +113,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a dete
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other.
 
-Still, if scribes have tells, a classifier should be able to learn them, so I trained one, a logistic regression, on all 768 numbers. It learned from most of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the rest. Scribes 4 and 5 left too few *k* to compare.
+Still, a classifier can pick up tells that are too small to form clusters, so I trained one, a logistic regression, on all 768 numbers. It learned from most of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the rest. Scribes 4 and 5 left too few *k* to compare, so I took the first three in pairs.
 
-In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. I then shuffled which scribe went with which sheet 200 times (a permutation test), leaving it nothing to learn, and it averaged 50% and never got that high. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
+In the picture below, Scribe 1's *k* is a little narrower for its height. When I compared Scribe 1 with each of the other two, the classifier named the same scribe as Davis 77% of the time against Scribe 2 and 72% against Scribe 3. I then shuffled which scribe went with which sheet and ran it all again 200 times (a permutation test), so there was nothing to learn. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, so that may only be the difference between A and B.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
