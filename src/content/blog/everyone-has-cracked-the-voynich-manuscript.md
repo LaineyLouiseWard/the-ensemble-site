@@ -101,7 +101,7 @@ My way in was a talk at UCD by Leif Denby, who studies clouds at the Danish Mete
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector (a Faster R-CNN) on them to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, leaving 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector (a Faster R-CNN) on them to find more. I cleaned each one to black ink on white and ended up with 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
