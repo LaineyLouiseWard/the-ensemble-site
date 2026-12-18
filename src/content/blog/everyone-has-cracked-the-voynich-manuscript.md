@@ -39,7 +39,7 @@ Within days WitchTok (the witchy corner of TikTok) was full of creators adding p
 
 VoynichTok fits in a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
-The videos have a deep distrust of men, and it has its reasons. Research into women's reproductive health is [underfunded](https://www.nature.com/articles/d41586-023-01475-2), and abortion rights have been rolled back. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
+I think the distrust of men in these videos has been fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
@@ -59,7 +59,7 @@ Taking it back needs no study, because the New Age says you [find the truth by l
 
 The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Being women apparently qualifies them to read it, and being experts disqualifies them.
 
-VoynichTok's idea has come from a man before. In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
+In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
 A narrower version of the idea has passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
@@ -135,4 +135,4 @@ The one difference I found follows Currier's A and B, so it fits Davis's separat
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed. For the rest I leaned on the people already in the ring. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the models I needed. For the rest I leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
