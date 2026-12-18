@@ -23,7 +23,7 @@ People have been throwing money and time at this book for centuries. A letter fr
 
 However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
 
-I haven't decoded the manuscript, but a talk about clouds inspired me to test one claim about its handwriting.
+I haven't decoded the manuscript, but a talk about clouds inspired me to look into one claim about its handwriting.
 
 <p style="font-size:0.85em;opacity:0.75;">* Check out <a href="https://www.ic.unicamp.br/~stolfi/voynich/mirror/reeds/docs/FSGminutes.txt">the minutes</a> from their first meeting in 1944!</p>
 
@@ -96,7 +96,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters. Those would be handwriting styles and not people, since one person can write in more than one.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. A style isn't a person, since one person can write in more than one, but whether the book holds five distinct styles or one still matters for the hoax question.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -110,29 +110,29 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
     <iframe src="/embeds/voynich-letters-map.html" title="Interactive map of every k and n in the Voynich Manuscript, placed by embedding" loading="lazy" style="width:1140px;max-width:none;height:760px;border:0;transform-origin:0 0;background:#fff;"></iframe>
   </div>
   <script>(function(){var w=document.currentScript.previousElementSibling,f=w.firstElementChild;function fit(){var s=Math.min(1,w.clientWidth/1140);f.style.transform="scale("+s+")";w.style.height=(760*s)+"px"}fit();new ResizeObserver(fit).observe(w)})()</script>
-  <figcaption>Every <em>k</em> I kept, placed on its first two principal components. Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters had too little ink after cleaning and were left out of the tests</figcaption>
+  <figcaption>Every <em>k</em> I kept, placed on its first two principal components. Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters had too little ink after cleaning and were left out of the comparisons</figcaption>
 </figure>
 
-To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to test.
+To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to compare.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
+
+<p style="font-size:0.85em;opacity:0.75;">* I ran the letter <em>n</em> the same way and it came out much the same</p>
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
   <figcaption>The average <em>k</em> on each scribe's pages. On the right, blue is ink more common for Scribe 1 and orange for Scribes 2 and 3</figcaption>
 </figure>
 
-The letter *n* gave the same result.
-
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
   <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier named the same scribe as Davis on the sheets left out, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
-I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
+I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To look for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
 
-Among the three of Davis's scribes I could test, the classifier possibly points to two handwriting styles and not three. How many people wrote the book is still open.
+Among the three of Davis's scribes I could compare, the letters fit the two kinds of handwriting Currier saw in 1976, and I found no division beyond that.
 
 ## The great equaliser
 
-Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to test Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
+Lately AI has been pitched as a sort of great equaliser. Truth be told, I only bothered to look into Davis's handwriting claim because AI found me the Voynichese Project's word outlines and the models I needed. The rest leaned on the people already in the ring. To find the letter Davis singled out, I trained my detector on boxes drawn by Timm, who disputes her count. But AI is a great equaliser of slop too, now that anyone can get an LLM to translate the book. Whether my work belongs in the Slop Bucket, I'll leave to you.
