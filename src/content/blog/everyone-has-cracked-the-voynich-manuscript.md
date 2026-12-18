@@ -37,8 +37,6 @@ In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the
 
 Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see whether it would grow the plants drawn in the book.
 
-<p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
-
 *Conspirituality* is the word the researchers Charlotte Ward and David Voas [coined in 2011](https://repository.essex.ac.uk/7980/) for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. VoynichTok fits in that little wedge.
 
 <figure class="figure-right">
@@ -51,6 +49,8 @@ The video hands the credit to "the women of TikTok", so you can open the app hav
 With AI, everyone in that echo chamber has a private one as well. This is where I think they are vulnerable to LLM [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf), or *glazing* if you've lost as many hours to TikTok research as I have. Say you mention the period tracker when you ask an LLM to translate a page. Unless you know how readily it takes a hint, you might be delighted to find that the text independently confirms what was worked out from the pictures.
 
 Voynich researchers now get so many theories from people and "their AIs" that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
+
+<p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
 ## Women behind the work
 
