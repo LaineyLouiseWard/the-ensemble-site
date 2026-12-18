@@ -27,6 +27,10 @@ const { avatars: plainAvatars = [] } = Astro.props
 
 // Christmas: snowy land layers, and a hatted copy of each character that has one
 const LAND = CHRISTMAS_HERO ? '/parallax/christmas' : '/parallax'
+// The snowy ground sits 30px higher, so more foreground snow shows, and the characters stand
+// inside it (3.8% of the hero higher) with snow under their feet.
+const GROUND_LIFT = CHRISTMAS_HERO ? 30 : 0
+const AVATAR_LIFT = CHRISTMAS_HERO ? 3.8 : 0
 const avatars = plainAvatars.map((a) => {
 	const hatted = CHRISTMAS_HERO && existsSync(`public/avatars/christmas/${a.id}.png`)
 	return { ...a, hatted, avatar: hatted ? `/avatars/christmas/${a.id}.png` : a.avatar }
@@ -169,7 +173,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			data-drift-dur="130"
 			data-drift-dir="-1"
 			data-drift-x="0"
-			style={`background: url('${LAND}/3.png') repeat-x center calc(100% + 65px) / auto 120%;`}
+			style={`background: url('${LAND}/3.png') repeat-x center calc(100% + ${65 - GROUND_LIFT}px) / auto 120%;`}
 		></div>
 
 		<div
@@ -179,7 +183,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 			data-drift-dur="60"
 			data-drift-dir="-1"
 			data-drift-x="-220"
-			style={`background: url('${LAND}/4.png') repeat-x -220px calc(100% + 30px) / auto 120%;`}
+			style={`background: url('${LAND}/4.png') repeat-x -220px calc(100% + ${30 - GROUND_LIFT}px) / auto 120%;`}
 		></div>
 
 		{/* Avatars — on top of the foreground grass (layer 4), drifting at the same rate.
@@ -199,7 +203,7 @@ const PHONE_AVATARS: Record<string, number> = { anton: 18, daire: 68 }
 						<a
 							href={`/authors/${a.id}/`}
 							class:list={['hero-avatar absolute', { 'phone-avatar': copy === 0 && a.id in PHONE_AVATARS }]}
-							style={`bottom: ${AVATAR_BOTTOM[a.id] ?? DEFAULT_BOTTOM}%; left: ${((copy * avatars.length + i) / (avatars.length * 2)) * 100}%; --phone-left: ${PHONE_AVATARS[a.id] ?? 0}%; pointer-events: auto;`}
+							style={`bottom: ${(AVATAR_BOTTOM[a.id] ?? DEFAULT_BOTTOM) + AVATAR_LIFT}%; left: ${((copy * avatars.length + i) / (avatars.length * 2)) * 100}%; --phone-left: ${PHONE_AVATARS[a.id] ?? 0}%; pointer-events: auto;`}
 						>
 							<img
 								src={a.avatar}
