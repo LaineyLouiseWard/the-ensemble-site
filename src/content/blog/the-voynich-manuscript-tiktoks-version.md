@@ -37,7 +37,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
 
 Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see if what grew matched the plants drawn in the book.
 
-The idea is that men hid women's knowledge and women are now taking it back. I think it all starts with a distrust of men, fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. That distrust makes it easy to fall into a little wedge of culture called *conspirituality*.
+The idea is that men hid women's knowledge and women are now taking it back. I think some of this starts with a distrust of men, fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. That distrust makes it easy to fall into a little wedge of culture called *conspirituality*.
 
 The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
