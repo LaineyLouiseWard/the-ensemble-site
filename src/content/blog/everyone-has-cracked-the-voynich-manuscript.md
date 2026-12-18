@@ -21,7 +21,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
 
 People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
 
-However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. These videos say more about the people sharing them than about the book.
+However, on 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. But they say more about the people sharing them than about the book.
 
 I haven't decoded the manuscript, but a talk about clouds inspired me to look into one claim about its handwriting.
 
