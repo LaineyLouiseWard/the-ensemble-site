@@ -113,9 +113,9 @@ Timm himself had drawn boxes round some of the *k* by hand, and I trained a Fast
   <figcaption>Every <em>k</em> I kept, placed on its first two principal components. Hover over a point to see the letter, its scribe and its page, or switch the colours to Currier's A and B. Grey letters had too little ink after cleaning and were left out of the tests</figcaption>
 </figure>
 
-To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier matches her when there is nothing to learn. Scribes 4 and 5 left too few *k* to test.
+To use all 768 numbers, I trained a classifier, a logistic regression, to tell the letters of one of Davis's scribes from another's. It learned from nine-tenths of the sheets of parchment, labelled with Davis's scribes, then named a scribe for every letter on the other tenth, until each sheet had been left out once. I then shuffled Davis's scribes between the sheets and ran it all again 200 times. This permutation test shows how often the classifier names the same scribe as Davis when there is nothing to learn. Scribes 4 and 5 left too few *k* to test.
 
-Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier matched Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.
+Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
@@ -125,8 +125,8 @@ Scribe 1's *k* is different, a little narrower for its height in the picture bel
 The letter *n* gave the same result.
 
 <figure>
-  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier agreed with Davis for each pair of scribes, with 50% marked as chance" />
-  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier matched her on the sheets left out, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
+  <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/scribe-tests.png" alt="A chart of how often the classifier named the same scribe as Davis for each pair of scribes, with 50% marked as chance" />
+  <figcaption>Each row is a pair of Davis's scribes. The dot is how often the classifier named the same scribe as Davis on the sheets left out, the bar is its 95% interval and the dashed line is chance (50%)</figcaption>
 </figure>
 
 I had been hoping the scribes would sit far apart on the map of letters, and that I'd get as clear a result as Leif. To test for clusters I averaged the embeddings on each page and fitted a Gaussian mixture model, with no scribe labels and the number of groups left open. It gave one group, a continuous spread with A pages mostly on one side and B on the other. Scribe 1's letters differ from the others on average, but not by enough to form a group of their own.
