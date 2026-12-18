@@ -37,7 +37,7 @@ In [the video](https://www.tiktok.com/@hellirunna/video/7687655685412113677) the
 
 Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see whether it would grow the plants drawn in the book.
 
-*Conspirituality* is the word the researchers Charlotte Ward and David Voas [coined in 2011](https://repository.essex.ac.uk/7980/) for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. VoynichTok fits in that little wedge.
+VoynichTok fits in a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the surprising intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/meme.jpg" alt="SpongeBob squinting with a look of disgust" style="max-width:min(100%,360px);margin-inline:auto;display:block;" />
