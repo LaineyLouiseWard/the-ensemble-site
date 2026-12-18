@@ -2,7 +2,7 @@
 title: 'Second-Year Slump: How to Escape'
 description: |
   Four things that help when the second-year slump creeps in.
-pubDate: 'Dec 16 2026 11:00'
+pubDate: 'Dec 18 2026 11:00'
 featured: true
 authors: ['sarah']
 track: 'phd-tips'

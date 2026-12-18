@@ -2,7 +2,7 @@
 title: "I simulated handing back quizzes 5,000 times (instead of doing my PhD)"
 description: |
   Five ways to hand back 60 marked quizzes, two lecture rooms and 5,000 simulated classes.
-pubDate: 'Dec 16 2026 10:00'
+pubDate: 'Dec 18 2026 10:00'
 featured: true
 authors: ["muhammad"]
 track: "research"
