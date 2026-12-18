@@ -96,7 +96,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. A style isn't a person, since one person can write in more than one, but whether the book holds five distinct styles or one still matters for the hoax question.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters, which would add weight to her five. One person can write in more than one style, but whether the book holds five distinct styles or one still matters for the hoax question.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
@@ -117,7 +117,7 @@ To use all 768 numbers, I trained a classifier, a logistic regression, to tell t
 
 Scribe 1's *k* is different, a little narrower for its height in the picture below. The classifier named the same scribe as Davis 77% and 72% of the time against Scribes 2 and 3. The shuffles averaged 50% and none got that high. But Scribe 1's pages are A and the others' almost all B, a difference Davis and Timm both accept. Between Scribes 2 and 3, on B pages only, it managed 57%, which 10 of the 200 shuffles matched or beat. So I found no reliable difference, though with only 18 sheets a small one could have been missed.\*
 
-<p style="font-size:0.85em;opacity:0.75;">* I ran the letter <em>n</em> the same way and it came out much the same</p>
+<p style="font-size:0.85em;opacity:0.75;">* The letter <em>n</em> came out much the same</p>
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/average-k.png" alt="The average letter k on the pages of Scribes 1, 2 and 3, and a map of where Scribe 1 differs from Scribes 2 and 3" />
