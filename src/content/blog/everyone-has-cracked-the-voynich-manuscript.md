@@ -9,7 +9,7 @@ tags: ['Voynich Manuscript', 'AI', 'TikTok', 'handwriting']
 coverCaption: 'The Voynich Manuscript, as solved on TikTok'
 ---
 
-The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script found in no other book.
+The Voynich is a fifteenth-century illuminated manuscript, much like the Book of Kells or the storybook that opens *Shrek* (2001), *Shrek 2* (2004), and *Shrek Forever After* (2010). Its pages are covered in vaguely recognisable plants, myelin-like tubes, and naked ladies in mysterious green pools. The text is in a script dubbed Voynichese, found in no other book.
 
 <figure>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;align-items:start;max-width:min(100%,640px);margin-inline:auto;">
