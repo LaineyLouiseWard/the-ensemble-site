@@ -19,7 +19,7 @@ The Voynich is a fifteenth-century illuminated manuscript, much like the Book of
   <figcaption>Two illuminated manuscripts, page 78r of the Voynich from <a href="https://collections.library.yale.edu/catalog/2002046">Yale's scans</a> (left) and the storybook from <em>Shrek</em> (right)</figcaption>
 </figure>
 
-People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough in 1598 to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
+People have been throwing money and time at this book for centuries. A letter from the 1660s says an emperor once paid 600 gold ducats for it, [enough around that time to buy a Swiss scholar's entire library](https://ceur-ws.org/Vol-3313/paper16.pdf). During the Second World War a team of codebreakers working for the US Army spent their time off on it.\* Despite all that, the manuscript sits at Yale today with its purpose and its language (dubbed Voynichese) still unknown.
 
 On 20 September 2026 a TikTok creator announced that the book had been *decoded*. Someone tell Yale! The video got 4.4 million views, and many more like it have followed. But they say more about the people sharing them than about the book.
 
@@ -35,7 +35,7 @@ I haven't decoded the manuscript, but a talk about clouds inspired me to look in
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/wicked-meme.jpg" alt="A TikTok still of someone flipping through a big book, captioned when Elphaba was reading the Grimmerie not even knowing what she was saying and genuinely reached flow state, with Elphaba crossed out for WitchTok and the Grimmerie for the Voynich Manuscript" style="max-width:min(100%,300px);margin-inline:auto;display:block;" />
 </figure>
 
-Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see whether it would grow the plants drawn in the book.
+Within days WitchTok (the witchy corner of TikTok) was full of creators adding period blood to jars of "moon water"\* to see if what grew matched the plants drawn in the book.
 
 I think it all starts with a distrust of men, fuelled by [underfunded](https://www.nature.com/articles/d41586-023-01475-2) research into women's reproductive health and the recent rollback of abortion rights. That distrust makes it easy to fall into a little wedge of culture called *conspirituality*. The researchers Charlotte Ward and David Voas [coined the word](https://repository.essex.ac.uk/7980/) in 2011 for the intersection of the mostly female world of the New Age (think crystals and tarot cards) and the mostly male world of conspiracy theory. Its followers believe that a secret group controls society and that humanity is going through a "paradigm shift" in consciousness. In VoynichTok's version, men hid women's knowledge and women are now taking it back.
 
@@ -44,7 +44,7 @@ I think it all starts with a distrust of men, fuelled by [underfunded](https://w
   <figcaption>Me, looking for a semblance of media/AI literacy in the big &rsquo;26</figcaption>
 </figure>
 
-Then people started asking LLMs to "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so VoynichTok has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place to put them called the Slop Bucket.
+Then people started asking LLMs to "decode" the book. LLMs are prone to [*sycophancy*](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) (aka *glazing*), so VoynichTok has become a weird 5D human centipede, with everyone and "their AIs" recycling slop. Voynich researchers now get so many theories that their main forum, voynich.ninja, has a place for them called the Slop Bucket.
 
 <p style="font-size:0.85em;opacity:0.75;">* Water left out overnight under a full moon</p>
 
@@ -55,24 +55,24 @@ Then people started asking LLMs to "decode" the book. LLMs are prone to [*sycoph
   <figcaption>Mary D'Imperio's 1978 study for the NSA</figcaption>
 </figure>
 
-The videos assume the experts were men, when women have been at the forefront of this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Being women apparently qualifies them to read it, and being experts disqualifies them.
+The videos assume the experts were men, when women pioneered this work. The cryptologist Mary D'Imperio wrote a book-length study of the manuscript for the NSA, America's code-breaking agency, back in 1978. Claire Bowern, a linguist at Yale, has measured where the text statistically resembles a natural language and where it doesn't. Being women apparently qualifies them to read it, and being experts disqualifies them.
 
 In 2017 a TV writer named Nicholas Gibbs announced in a British literary magazine that the book was a women's health manual. Scholars didn't buy it, since the Latin he got out of it made no grammatical sense. The palaeographer Lisa Fagin Davis wrote, "I've reviewed dozens of 'solutions,' and this one is just as unconvincing as the last 3,000."
 
-A narrower version of the idea has passed peer review. Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* in 2024 that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
+A narrower claim has passed peer review. In 2024 Keagan Brewer and Michelle Lewis [proposed](https://doi.org/10.1093/shm/hkad099) in the journal *Social History of Medicine* that the book's largest drawing shows sex and conception. They note that a physician of the time wanted recipes for contraception and abortion written in "secret letters".
 
-To me, the videos' anger at men lands on the women who did the work.
+To me, the videos' distrust of men lands on the women who did the work.
 
 ## How many scribes?
 
-Davis is one of those women, and her best-known claim is about who wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
+Davis is one of those women, and her best-known claim is about how many people wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
 <figure class="figure-right">
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/rugg-grille.png" alt="A blue card with three holes cut in it, lying on a handwritten table of Voynich syllables" style="max-width:min(100%,420px);margin-inline:auto;display:block;" />
   <figcaption>Rugg's Cardan grille on his table of syllables</figcaption>
 </figure>
 
-The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax, with two men selling gibberish to an emperor (a Renaissance Ocean's Two). Gordon Rugg, a computing lecturer at Keele University, showed in 2004 that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
+The number of scribes matters because the book may be unreadable on purpose. One theory is that the whole thing is a hoax. Gordon Rugg, a computing lecturer at Keele University, showed in 2004 that a single person could turn out Voynich-like text with a table of syllables and a Cardan grille, a card with three slots cut in it. And if the book is a hoax, it's human slop (how ironic!).
 
 The evidence for more than one writer goes back to 1976, when the cryptologist Prescott Currier showed that the text is written in two varieties, which he called "languages" A and B. In the plant pages, the A pages are in one handwriting and the B pages in another. He said a hoax is much harder to explain if more than one person and more than one "language" were involved.
 
@@ -99,7 +99,7 @@ My way in was a talk at UCD by Leif Denby, who studies clouds at the Danish Mete
   <figcaption>Each <em>k</em> is found on the page, cut out and cleaned, then turned into an embedding, 768 numbers that represent its ink</figcaption>
 </figure>
 
-Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector on them, a Faster R-CNN, to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, leaving 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
+Timm himself had drawn boxes round some of the *k* by hand, and I trained a detector (a Faster R-CNN) on them to find more. I cleaned each one to black ink on white and left out the tenth of them with the least ink, leaving 6,386. DINOv3, an image model already trained by Meta, turned each into an embedding of 768 numbers. To plot them I reduced the 768 to two by principal component analysis, and letters that look alike sit close together.
 
 <figure>
   <div style="width:100%;overflow:hidden;">
