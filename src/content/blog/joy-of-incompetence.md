@@ -4,7 +4,6 @@ description: |
   Meditations on existential pressures set in the Swedish forest.
 pubDate: 'Oct 12 2026 10:00'
 authors: ["julius"]
-featured: true
 track: "phd-tips"
 # track options: phd-tips | events | discussion | research
 #

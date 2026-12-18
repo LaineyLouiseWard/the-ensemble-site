@@ -74,8 +74,12 @@ node scripts/send-newsletter.mjs creation-of-a-break
 # feature TWO posts in one email (first = hero with blurb+button, second = "Also new"):
 node scripts/send-newsletter.mjs <slug1> <slug2>
 
-# THREE posts (first = hero, second and third = "Also new", in that order):
+# THREE posts, one box each (first = large box with cover, blurb and link; second and
+# third = two smaller boxes, side by side on wide screens and stacked on phones):
 node scripts/send-newsletter.mjs <slug1> <slug2> <slug3>
+
+# FOUR posts (as for three, plus a slim fourth box across the bottom):
+node scripts/send-newsletter.mjs <slug1> <slug2> <slug3> <slug4>
 
 # check the layout locally without touching Resend (open the file in a browser;
 # run with SITE_URL=http://localhost:4399 while `yarn dev` is running to see images):
@@ -88,6 +92,9 @@ The script:
   avatar, which appears as a mini icon beside the byline,
 - ensures a stable cover copy exists at `public/email/<slug>.png` (creating it from the
   post cover if missing — commit & deploy that file before sending),
+- in the three- and four-post emails, shows `public/email/<slug>-card.jpg` in the smaller boxes
+  when that file exists, else the full cover. Crop each one by hand to 3:2, 600 px wide,
+  so the boxes match (commit & deploy these too),
 - fills the template and **creates the broadcast as a draft** (it never sends).
 
 Then go to **[resend.com/broadcasts](https://resend.com/broadcasts)**, open the draft,
