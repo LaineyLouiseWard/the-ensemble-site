@@ -96,7 +96,7 @@ For a century this book has been one long argument between palaeographers, crypt
   <figcaption>Four of Leif's cloud categories, one per column, from his <a href="https://doi.org/10.1029/2019GL085190">2020 paper</a></figcaption>
 </figure>
 
-Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters. The test is of handwriting styles and not of people, since one person can write in more than one.
+Leif Denby studies clouds at the Danish Met. Institute, which makes him a nephologist. He came to UCD and gave a talk about categorising mesoscale cloud patterns in satellite images without assuming a number of categories. A neural network turns each image into an embedding (a vector of numbers). Similar images have embeddings that sit close together, so they fall into clusters, and the clusters are the categories. By the same logic, if Davis's scribes each wrote a letter in their own style, its embeddings should form distinct clusters. Those would be handwriting styles and not people, since one person can write in more than one.
 
 <figure>
   <img src="/images/blog/everyone-has-cracked-the-voynich-manuscript/pipeline.png" alt="The steps from a page scan to one letter k and then to a list of 768 numbers" />
