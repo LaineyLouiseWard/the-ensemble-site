@@ -67,7 +67,7 @@ A version of the idea has passed peer review. In 2024 Keagan Brewer and Michelle
 
 Behind the videos is a community with a deep distrust of men, and it has its reasons. Medicine has long neglected women, and in the US men have been writing abortion law. Conspirituality gives that distrust a story, in which men hid women's knowledge and women are now taking it back. To me, it is anger at men being used to override the foundational work done by women.
 
-## How many people wrote it?
+## How many scribes?
 
 Davis is one of those women, and her best-known claim is about who wrote the manuscript. In 2020 she identified five scribes, starting from one tall looped character that researchers transliterate as *k*. "Like careless poker players, scribes have 'tells,'" she wrote. The letter *n*, which she considers more telling still, gave her the same five.
 
